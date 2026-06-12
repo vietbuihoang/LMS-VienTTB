@@ -1,0 +1,94 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-06-12 00:13:17.001452",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "ten_khoa",
+  "loai_hinh",
+  "so_khoa",
+  "so_hv",
+  "so_tiet",
+  "muc_thu_du_kien",
+  "quy_dia_diem",
+  "don_vi_phu_trach",
+  "xac_nhan_tckt"
+ ],
+ "fields": [
+  {
+   "columns": 3,
+   "fieldname": "ten_khoa",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "T\u00ean kh\u00f3a",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "loai_hinh",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Lo\u1ea1i h\u00ecnh",
+   "options": "A1 - \u0110TLT c\u00e1n b\u1ed9 y t\u1ebf\nA2 - B\u1ed3i d\u01b0\u1ee1ng/c\u1eadp nh\u1eadt\nA3 - T\u1eadp hu\u1ea5n ng\u1eafn h\u1ea1n\nA4 - \u0110\u00e0o t\u1ea1o ki\u1ec3m \u0111\u1ecbnh vi\u00ean\nA5 - H\u1ed9i th\u1ea3o/t\u1ecda \u0111\u00e0m\nA6 - \u0110\u00e0o t\u1ea1o \u0111\u1eb7t h\u00e0ng\nA7 - \u0110\u00e0o t\u1ea1o l\u01b0u \u0111\u1ed9ng\nA8 - Ph\u1ed1i h\u1ee3p/li\u00ean k\u1ebft"
+  },
+  {
+   "columns": 1,
+   "fieldname": "so_khoa",
+   "fieldtype": "Int",
+   "label": "S\u1ed1 kh\u00f3a"
+  },
+  {
+   "columns": 1,
+   "fieldname": "so_hv",
+   "fieldtype": "Int",
+   "label": "S\u1ed1 HV/kh\u00f3a"
+  },
+  {
+   "columns": 1,
+   "fieldname": "so_tiet",
+   "fieldtype": "Int",
+   "label": "S\u1ed1 ti\u1ebft"
+  },
+  {
+   "columns": 2,
+   "fieldname": "muc_thu_du_kien",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "M\u1ee9c thu d\u1ef1 ki\u1ebfn"
+  },
+  {
+   "fieldname": "quy_dia_diem",
+   "fieldtype": "Data",
+   "label": "Qu\u00fd \u2013 \u0111\u1ecba \u0111i\u1ec3m"
+  },
+  {
+   "fieldname": "don_vi_phu_trach",
+   "fieldtype": "Data",
+   "label": "\u0110\u01a1n v\u1ecb ph\u1ee5 tr\u00e1ch"
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "xac_nhan_tckt",
+   "fieldtype": "Check",
+   "label": "TCKT x\u00e1c nh\u1eadn"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-06-12 00:13:17.001452",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Ke Hoach Khoa Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

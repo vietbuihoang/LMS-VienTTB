@@ -167,8 +167,7 @@
    "fieldname": "chu_nhiem_lop",
    "fieldtype": "Link",
    "label": "Ch\u1ee7 nhi\u1ec7m l\u1edbp",
-   "options": "User",
-   "reqd": 1
+   "options": "User"
   },
   {
    "description": "Sinh t\u1ef1 \u0111\u1ed9ng khi ch\u1ed1t BM18",
@@ -206,8 +205,7 @@
    "fieldname": "giang_vien",
    "fieldtype": "Table",
    "label": "Danh s\u00e1ch gi\u1ea3ng vi\u00ean",
-   "options": "VTTB Khoa GV Item",
-   "reqd": 1
+   "options": "VTTB Khoa GV Item"
   },
   {
    "fieldname": "sec_dt",
@@ -218,8 +216,7 @@
    "fieldname": "du_toan",
    "fieldtype": "Table",
    "label": "D\u1ef1 to\u00e1n theo kho\u1ea3n m\u1ee5c",
-   "options": "VTTB Du Toan Item",
-   "reqd": 1
+   "options": "VTTB Du Toan Item"
   },
   {
    "fieldname": "sec_cl",
@@ -252,7 +249,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-06-12 09:11:00.844244",
+ "modified": "2026-06-12 00:15:03.940227",
  "modified_by": "Administrator",
  "module": "LMS VienTTB",
  "name": "VTTB Khoa Dao Tao",

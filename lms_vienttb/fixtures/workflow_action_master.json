@@ -2,6 +2,62 @@
  {
   "docstatus": 0,
   "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 00:19:14.119586",
+  "name": "Trình soát",
+  "workflow_action_name": "Trình soát"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 00:19:14.127032",
+  "name": "Đạt pháp lý",
+  "workflow_action_name": "Đạt pháp lý"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 00:19:14.128411",
+  "name": "Ký phát hành",
+  "workflow_action_name": "Ký phát hành"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 00:19:14.282263",
+  "name": "Xác nhận hồ sơ",
+  "workflow_action_name": "Xác nhận hồ sơ"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 00:19:14.283816",
+  "name": "Không đạt",
+  "workflow_action_name": "Không đạt"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 00:13:17.839953",
+  "name": "Lấy ý kiến",
+  "workflow_action_name": "Lấy ý kiến"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 00:13:17.846810",
+  "name": "Họp Hội đồng",
+  "workflow_action_name": "Họp Hội đồng"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 00:13:17.848364",
+  "name": "Trình VT",
+  "workflow_action_name": "Trình VT"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
   "modified": "2026-06-11 23:59:03.083279",
   "name": "Trình thẩm định",
   "workflow_action_name": "Trình thẩm định"

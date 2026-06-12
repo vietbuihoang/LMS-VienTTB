@@ -1,0 +1,234 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "HV-.#####",
+ "creation": "2026-06-12 00:19:13.785360",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "sec_kh",
+  "khoa_dao_tao",
+  "ma_hv",
+  "trang_thai",
+  "sec_hs",
+  "ho_ten",
+  "ngay_sinh",
+  "gioi_tinh",
+  "cccd",
+  "col_hs",
+  "don_vi",
+  "khoa_phong_chuc_danh",
+  "trinh_do",
+  "so_gphn",
+  "sec_lh",
+  "sdt",
+  "email",
+  "hinh_thuc_dang_ky",
+  "cong_van_cu",
+  "col_lh",
+  "thong_tin_hoa_don",
+  "sec_dlcn",
+  "dong_y_dlcn"
+ ],
+ "fields": [
+  {
+   "fieldname": "sec_kh",
+   "fieldtype": "Section Break",
+   "label": "Kh\u00f3a & \u0111\u1ecbnh danh"
+  },
+  {
+   "fieldname": "khoa_dao_tao",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Kh\u00f3a \u0111\u00e0o t\u1ea1o",
+   "options": "VTTB Khoa Dao Tao",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ma_hv",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "M\u00e3 h\u1ecdc vi\u00ean",
+   "read_only": 1
+  },
+  {
+   "default": "M\u1edbi",
+   "fieldname": "trang_thai",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Tr\u1ea1ng th\u00e1i",
+   "options": "M\u1edbi\nCh\u1edd b\u1ed5 sung\nH\u1ee3p l\u1ec7\n\u0110\u1ee7 \u0111i\u1ec1u ki\u1ec7n\nKh\u00f4ng \u0111\u1ee7 \u0111i\u1ec1u ki\u1ec7n\nDanh s\u00e1ch ch\u1edd\n\u0110\u00e3 v\u00e0o l\u1edbp\n\u0110\u00e3 r\u00fat"
+  },
+  {
+   "fieldname": "sec_hs",
+   "fieldtype": "Section Break",
+   "label": "H\u1ed3 s\u01a1 h\u1ecdc vi\u00ean (BM14)"
+  },
+  {
+   "fieldname": "ho_ten",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "H\u1ecd t\u00ean",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ngay_sinh",
+   "fieldtype": "Date",
+   "label": "Ng\u00e0y sinh"
+  },
+  {
+   "fieldname": "gioi_tinh",
+   "fieldtype": "Select",
+   "label": "Gi\u1edbi t\u00ednh",
+   "options": "Nam\nN\u1eef\nKh\u00e1c"
+  },
+  {
+   "fieldname": "cccd",
+   "fieldtype": "Data",
+   "label": "CCCD"
+  },
+  {
+   "fieldname": "col_hs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "don_vi",
+   "fieldtype": "Data",
+   "label": "\u0110\u01a1n v\u1ecb c\u00f4ng t\u00e1c"
+  },
+  {
+   "fieldname": "khoa_phong_chuc_danh",
+   "fieldtype": "Data",
+   "label": "Khoa/ph\u00f2ng \u2013 ch\u1ee9c danh"
+  },
+  {
+   "fieldname": "trinh_do",
+   "fieldtype": "Data",
+   "label": "Tr\u00ecnh \u0111\u1ed9"
+  },
+  {
+   "description": "B\u1eaft bu\u1ed9c v\u1edbi kh\u00f3a t\u00ednh gi\u1edd t\u00edn ch\u1ec9 (C3)",
+   "fieldname": "so_gphn",
+   "fieldtype": "Data",
+   "label": "S\u1ed1 GPHN"
+  },
+  {
+   "fieldname": "sec_lh",
+   "fieldtype": "Section Break",
+   "label": "Li\u00ean h\u1ec7 & \u0111\u0103ng k\u00fd"
+  },
+  {
+   "fieldname": "sdt",
+   "fieldtype": "Data",
+   "label": "S\u0110T"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "default": "C\u00e1 nh\u00e2n",
+   "fieldname": "hinh_thuc_dang_ky",
+   "fieldtype": "Select",
+   "label": "H\u00ecnh th\u1ee9c \u0111\u0103ng k\u00fd",
+   "options": "C\u00e1 nh\u00e2n\n\u0110\u01a1n v\u1ecb c\u1eed"
+  },
+  {
+   "depends_on": "eval:doc.hinh_thuc_dang_ky=='\u0110\u01a1n v\u1ecb c\u1eed'",
+   "fieldname": "cong_van_cu",
+   "fieldtype": "Link",
+   "label": "C\u00f4ng v\u0103n c\u1eed",
+   "options": "VTTB Cong Van Cu"
+  },
+  {
+   "fieldname": "col_lh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "thong_tin_hoa_don",
+   "fieldtype": "Small Text",
+   "label": "Th\u00f4ng tin xu\u1ea5t h\u00f3a \u0111\u01a1n (s\u01a1 b\u1ed9)"
+  },
+  {
+   "fieldname": "sec_dlcn",
+   "fieldtype": "Section Break",
+   "label": "\u0110\u1ed3ng \u00fd d\u1eef li\u1ec7u c\u00e1 nh\u00e2n"
+  },
+  {
+   "description": "B\u1eaft bu\u1ed9c \u2014 ch\u1eb7n l\u01b0u n\u1ebfu thi\u1ebfu (Ph\u1ea7n 7 \u0110i\u1ec1u 3)",
+   "fieldname": "dong_y_dlcn",
+   "fieldtype": "Link",
+   "label": "B\u1ea3n \u0111\u1ed3ng \u00fd DLCN (BM40)",
+   "options": "VTTB Dong Y DLCN"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-06-12 00:19:13.785360",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Dang Ky Hoc Vien",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB Chu Nhiem Lop",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB TTDT Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB QLKH Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "ho_ten",
+ "track_changes": 1,
+ "track_views": 1
+}

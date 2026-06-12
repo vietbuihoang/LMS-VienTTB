@@ -1,0 +1,179 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "DY-.#####",
+ "creation": "2026-06-12 00:19:12.869590",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "ho_ten",
+  "cccd",
+  "email",
+  "col1",
+  "phien_ban_bm41",
+  "kenh",
+  "thoi_diem",
+  "sec1",
+  "md_quan_ly_lop",
+  "md_cong_khai_cc",
+  "md_khao_sat",
+  "col2",
+  "md_thong_tin_khoa_moi",
+  "md_du_lieu_suc_khoe",
+  "file_scan"
+ ],
+ "fields": [
+  {
+   "fieldname": "ho_ten",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "H\u1ecd t\u00ean ch\u1ee7 th\u1ec3",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cccd",
+   "fieldtype": "Data",
+   "label": "CCCD"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Email"
+  },
+  {
+   "fieldname": "col1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "phien_ban_bm41",
+   "fieldtype": "Data",
+   "label": "Phi\u00ean b\u1ea3n th\u00f4ng b\u00e1o (BM41) \u0111\u00e3 \u0111\u1ecdc",
+   "reqd": 1
+  },
+  {
+   "default": "Web Form",
+   "fieldname": "kenh",
+   "fieldtype": "Select",
+   "label": "K\u00eanh thu th\u1eadp",
+   "options": "Web Form\nGi\u1ea5y\nEmail",
+   "reqd": 1
+  },
+  {
+   "fieldname": "thoi_diem",
+   "fieldtype": "Datetime",
+   "label": "Th\u1eddi \u0111i\u1ec3m \u0111\u1ed3ng \u00fd"
+  },
+  {
+   "fieldname": "sec1",
+   "fieldtype": "Section Break",
+   "label": "\u0110\u1ed3ng \u00fd theo t\u1eebng m\u1ee5c \u0111\u00edch (Ph\u1ea7n 7)"
+  },
+  {
+   "default": "1",
+   "fieldname": "md_quan_ly_lop",
+   "fieldtype": "Check",
+   "label": "M\u01101: Qu\u1ea3n l\u00fd l\u1edbp h\u1ecdc"
+  },
+  {
+   "default": "0",
+   "fieldname": "md_cong_khai_cc",
+   "fieldtype": "Check",
+   "label": "M\u01102: C\u00f4ng khai 4 tr\u01b0\u1eddng khi c\u1ea5p ch\u1ee9ng ch\u1ec9"
+  },
+  {
+   "default": "0",
+   "fieldname": "md_khao_sat",
+   "fieldtype": "Check",
+   "label": "M\u01103: Li\u00ean h\u1ec7 kh\u1ea3o s\u00e1t 3\u20136 th\u00e1ng"
+  },
+  {
+   "fieldname": "col2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "md_thong_tin_khoa_moi",
+   "fieldtype": "Check",
+   "label": "M\u01104: G\u1eedi th\u00f4ng tin kh\u00f3a m\u1edbi"
+  },
+  {
+   "default": "0",
+   "fieldname": "md_du_lieu_suc_khoe",
+   "fieldtype": "Check",
+   "label": "M\u01105: D\u1eef li\u1ec7u s\u1ee9c kh\u1ecfe (khi kh\u00f3a y\u00eau c\u1ea7u)"
+  },
+  {
+   "fieldname": "file_scan",
+   "fieldtype": "Attach",
+   "label": "B\u1ea3n k\u00fd scan (k\u00eanh gi\u1ea5y)"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-06-12 00:19:12.869590",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Dong Y DLCN",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB DPO",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB QLKH Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB Chu Nhiem Lop",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_views": 1
+}

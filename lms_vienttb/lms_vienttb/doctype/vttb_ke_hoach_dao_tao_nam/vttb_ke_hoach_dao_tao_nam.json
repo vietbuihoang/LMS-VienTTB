@@ -1,0 +1,184 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:KHN-{nam}",
+ "creation": "2026-06-12 00:13:17.607176",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "nam",
+  "muc_tieu",
+  "sec1",
+  "danh_gia_nam_truoc",
+  "sec2",
+  "danh_muc_khoa",
+  "nguon_luc",
+  "du_toan_tong",
+  "bien_ban_hoi_dong",
+  "sec3",
+  "so_qd_phe_duyet",
+  "ngay_qd",
+  "col1",
+  "url_cong_khai",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "nam",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "N\u0103m k\u1ebf ho\u1ea1ch",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "description": "S\u1ed1 kh\u00f3a, s\u1ed1 HV, kh\u00f3a x\u00e2y ch\u01b0\u01a1ng tr\u00ecnh m\u1edbi",
+   "fieldname": "muc_tieu",
+   "fieldtype": "Small Text",
+   "label": "M\u1ee5c ti\u00eau n\u0103m",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sec1",
+   "fieldtype": "Section Break",
+   "label": "\u0110\u00e1nh gi\u00e1 n\u0103m tr\u01b0\u1edbc"
+  },
+  {
+   "description": "S\u1ed1 kh\u00f3a, s\u1ed1 HV, s\u1ed1 CC/GCN, doanh thu \u2013 chi ph\u00ed, t\u1ed3n t\u1ea1i",
+   "fieldname": "danh_gia_nam_truoc",
+   "fieldtype": "Text Editor",
+   "label": "\u0110\u00e1nh gi\u00e1 k\u1ebft qu\u1ea3 n\u0103m tr\u01b0\u1edbc",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sec2",
+   "fieldtype": "Section Break",
+   "label": "Danh m\u1ee5c kh\u00f3a d\u1ef1 ki\u1ebfn"
+  },
+  {
+   "fieldname": "danh_muc_khoa",
+   "fieldtype": "Table",
+   "label": "Danh m\u1ee5c kh\u00f3a",
+   "options": "VTTB Ke Hoach Khoa Item",
+   "reqd": 1
+  },
+  {
+   "description": "GV, ph\u00f2ng h\u1ecdc/TH, thi\u1ebft b\u1ecb, nhu c\u1ea7u b\u1ed5 sung",
+   "fieldname": "nguon_luc",
+   "fieldtype": "Small Text",
+   "label": "Ngu\u1ed3n l\u1ef1c"
+  },
+  {
+   "fieldname": "du_toan_tong",
+   "fieldtype": "Attach",
+   "label": "D\u1ef1 to\u00e1n thu \u2013 chi t\u1ed5ng th\u1ec3 (TCKT)"
+  },
+  {
+   "fieldname": "bien_ban_hoi_dong",
+   "fieldtype": "Attach",
+   "label": "Bi\u00ean b\u1ea3n H\u1ed9i \u0111\u1ed3ng KH&\u0110T"
+  },
+  {
+   "fieldname": "sec3",
+   "fieldtype": "Section Break",
+   "label": "Ph\u00ea duy\u1ec7t & c\u00f4ng khai"
+  },
+  {
+   "fieldname": "so_qd_phe_duyet",
+   "fieldtype": "Data",
+   "label": "S\u1ed1 Q\u0110 ph\u00ea duy\u1ec7t"
+  },
+  {
+   "fieldname": "ngay_qd",
+   "fieldtype": "Date",
+   "label": "Ng\u00e0y Q\u0110"
+  },
+  {
+   "fieldname": "col1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "T\u1ef1 ghi khi publish (QT34)",
+   "fieldname": "url_cong_khai",
+   "fieldtype": "Data",
+   "label": "B\u1eb1ng ch\u1ee9ng c\u00f4ng khai (URL)"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "VTTB Ke Hoach Dao Tao Nam",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-06-12 00:13:17.607176",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Ke Hoach Dao Tao Nam",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB QLKH Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB TCKT Ke Toan",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB Vien Truong",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

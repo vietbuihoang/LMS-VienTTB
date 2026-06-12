@@ -3,6 +3,87 @@
   "docstatus": 0,
   "doctype": "Workflow State",
   "icon": "",
+  "modified": "2026-06-12 00:19:14.092345",
+  "name": "QLKH soát",
+  "style": "",
+  "workflow_state_name": "QLKH soát"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-12 00:19:14.114373",
+  "name": "TCKT soát mức thu",
+  "style": "",
+  "workflow_state_name": "TCKT soát mức thu"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-12 00:19:14.115922",
+  "name": "Đã đăng",
+  "style": "Success",
+  "workflow_state_name": "Đã đăng"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-12 00:19:14.275856",
+  "name": "Mới",
+  "style": "Warning",
+  "workflow_state_name": "Mới"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-12 00:19:14.277412",
+  "name": "Hợp lệ",
+  "style": "",
+  "workflow_state_name": "Hợp lệ"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-12 00:19:14.278848",
+  "name": "Đủ điều kiện",
+  "style": "Success",
+  "workflow_state_name": "Đủ điều kiện"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-12 00:19:14.280371",
+  "name": "Không đủ điều kiện",
+  "style": "Danger",
+  "workflow_state_name": "Không đủ điều kiện"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-12 00:13:17.807278",
+  "name": "Lấy ý kiến",
+  "style": "",
+  "workflow_state_name": "Lấy ý kiến"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-12 00:13:17.827199",
+  "name": "Thẩm định Hội đồng",
+  "style": "",
+  "workflow_state_name": "Thẩm định Hội đồng"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
   "modified": "2026-06-11 23:59:02.748176",
   "name": "Dự thảo",
   "style": "Warning",
