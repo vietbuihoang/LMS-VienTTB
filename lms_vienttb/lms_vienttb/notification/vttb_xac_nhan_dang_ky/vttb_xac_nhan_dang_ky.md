@@ -1,0 +1,1 @@
+<p>Kính gửi {{ doc.ho_ten }},</p><p>Viện Trang thiết bị và Công trình y tế đã tiếp nhận phiếu đăng ký của Ông/Bà cho khóa <b>{{ doc.khoa_dao_tao }}</b>. Mã học viên: <b>{{ doc.ma_hv }}</b>.</p><p>Viện sẽ liên hệ xác nhận điều kiện và hướng dẫn nộp phí. Trân trọng.</p>

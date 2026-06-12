@@ -1,0 +1,31 @@
+{
+ "attach_files": "",
+ "attach_print": 0,
+ "channel": "Email",
+ "condition": "doc.trang_thai == '\u0110\u00e3 ph\u00e1t'",
+ "creation": "2026-06-12 03:21:28.967974",
+ "days_in_advance": 0,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "VTTB So Cap",
+ "enabled": 1,
+ "event": "Value Change",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "<p>Ch\u1ee9ng ch\u1ec9 <b>{{ doc.so_hieu }}</b> ({{ doc.ho_ten }}) \u0111\u00e3 chuy\u1ec3n tr\u1ea1ng th\u00e1i '\u0110\u00e3 ph\u00e1t'. Ki\u1ec3m tra danh s\u00e1ch c\u00f4ng khai 4 tr\u01b0\u1eddng tr\u00ean website (QT34).</p>",
+ "message_type": "Markdown",
+ "modified": "2026-06-12 03:21:28.967974",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Chung Chi Da Phat",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "receiver_by_role": "VTTB QLKH Manager"
+  }
+ ],
+ "send_system_notification": 0,
+ "send_to_all_assignees": 0,
+ "subject": "Ch\u1ee9ng ch\u1ec9 {{ doc.so_hieu }} \u0111\u00e3 ph\u00e1t \u2014 ki\u1ec3m tra c\u00f4ng khai",
+ "value_changed": "trang_thai"
+}

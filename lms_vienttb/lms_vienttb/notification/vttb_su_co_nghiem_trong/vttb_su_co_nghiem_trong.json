@@ -1,0 +1,33 @@
+{
+ "attach_files": "",
+ "attach_print": 0,
+ "channel": "Email",
+ "condition": "doc.muc_do == 'Nghi\u00eam tr\u1ecdng'",
+ "creation": "2026-06-12 03:21:28.941384",
+ "days_in_advance": 0,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "VTTB Su Co DLCN",
+ "enabled": 1,
+ "event": "Save",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "<p><b>S\u1ef1 c\u1ed1 DLCN/ATTT m\u1ee9c nghi\u00eam tr\u1ecdng</b> v\u1eeba \u0111\u01b0\u1ee3c ghi nh\u1eadn ({{ doc.name }}).</p><p>Lo\u1ea1i: {{ doc.loai_su_co }} \u00b7 S\u1ed1 ch\u1ee7 th\u1ec3 \u01b0\u1edbc t\u00ednh: {{ doc.so_chu_the }} \u00b7 D\u1eef li\u1ec7u nh\u1ea1y c\u1ea3m: {% if doc.co_nhay_cam %}C\u00f3{% else %}Kh\u00f4ng{% endif %}.</p><p>\u0110\u1ec1 ngh\u1ecb x\u1eed l\u00fd v\u00e0 th\u1ef1c hi\u1ec7n ngh\u0129a v\u1ee5 th\u00f4ng b\u00e1o trong 24 gi\u1edd (\u0110i\u1ec1u 23 Lu\u1eadt 91/2025).</p>",
+ "message_type": "Markdown",
+ "modified": "2026-06-12 03:21:28.941384",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Su Co Nghiem Trong",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "receiver_by_role": "VTTB Vien Truong"
+  },
+  {
+   "receiver_by_role": "VTTB DPO"
+  }
+ ],
+ "send_system_notification": 0,
+ "send_to_all_assignees": 0,
+ "subject": "[KH\u1ea8N] S\u1ef1 c\u1ed1 DLCN nghi\u00eam tr\u1ecdng: {{ doc.name }}"
+}

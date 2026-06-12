@@ -1,0 +1,1 @@
+<p><b>Sự cố DLCN/ATTT mức nghiêm trọng</b> vừa được ghi nhận ({{ doc.name }}).</p><p>Loại: {{ doc.loai_su_co }} · Số chủ thể ước tính: {{ doc.so_chu_the }} · Dữ liệu nhạy cảm: {% if doc.co_nhay_cam %}Có{% else %}Không{% endif %}.</p><p>Đề nghị xử lý và thực hiện nghĩa vụ thông báo trong 24 giờ (Điều 23 Luật 91/2025).</p>

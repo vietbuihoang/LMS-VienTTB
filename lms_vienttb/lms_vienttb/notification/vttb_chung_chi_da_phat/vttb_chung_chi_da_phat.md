@@ -1,0 +1,1 @@
+<p>Chứng chỉ <b>{{ doc.so_hieu }}</b> ({{ doc.ho_ten }}) đã chuyển trạng thái 'Đã phát'. Kiểm tra danh sách công khai 4 trường trên website (QT34).</p>
