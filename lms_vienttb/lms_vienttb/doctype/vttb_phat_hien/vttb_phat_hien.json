@@ -1,0 +1,74 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-06-12 04:56:20.096251",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "noi_dung",
+  "muc_do",
+  "kien_nghi",
+  "dau_moi",
+  "han",
+  "da_dong"
+ ],
+ "fields": [
+  {
+   "fieldname": "noi_dung",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Ph\u00e1t hi\u1ec7n",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "muc_do",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "M\u1ee9c \u0111\u1ed9",
+   "options": "Th\u1ea5p\nTrung b\u00ecnh\nCao\nNghi\u00eam tr\u1ecdng"
+  },
+  {
+   "fieldname": "kien_nghi",
+   "fieldtype": "Small Text",
+   "label": "Ki\u1ebfn ngh\u1ecb"
+  },
+  {
+   "columns": 2,
+   "fieldname": "dau_moi",
+   "fieldtype": "Link",
+   "label": "\u0110\u1ea7u m\u1ed1i",
+   "options": "User"
+  },
+  {
+   "columns": 1,
+   "fieldname": "han",
+   "fieldtype": "Date",
+   "label": "H\u1ea1n"
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "da_dong",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "\u0110\u00e3 \u0111\u00f3ng"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-06-12 04:56:20.096251",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Phat Hien",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

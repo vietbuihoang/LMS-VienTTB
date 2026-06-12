@@ -1,0 +1,104 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:so_hieu_vb",
+ "creation": "2026-06-12 04:56:20.328336",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "so_hieu_vb",
+  "ten_vb",
+  "nhom",
+  "col1",
+  "tinh_trang",
+  "ky_ra_soat",
+  "tac_dong"
+ ],
+ "fields": [
+  {
+   "fieldname": "so_hieu_vb",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "S\u1ed1 hi\u1ec7u v\u0103n b\u1ea3n",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "ten_vb",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "T\u00ean v\u0103n b\u1ea3n",
+   "reqd": 1
+  },
+  {
+   "fieldname": "nhom",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Nh\u00f3m (9 nh\u00f3m)",
+   "options": "Gi\u00e1o d\u1ee5c-GDNN\nY t\u1ebf-\u0110TLT\nGi\u00e1-h\u1ecdc ph\u00ed\nH\u00f3a \u0111\u01a1n-thu\u1ebf-k\u1ebf to\u00e1n\nV\u0103n th\u01b0-l\u01b0u tr\u1eef\nDLCN-ATTT\n\u0110\u01a1n v\u1ecb s\u1ef1 nghi\u1ec7p\nChuy\u00ean ng\u00e0nh TBYT\nN\u1ed9i b\u1ed9 Vi\u1ec7n"
+  },
+  {
+   "fieldname": "col1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "C\u00f2n hi\u1ec7u l\u1ef1c",
+   "fieldname": "tinh_trang",
+   "fieldtype": "Select",
+   "label": "T\u00ecnh tr\u1ea1ng hi\u1ec7u l\u1ef1c",
+   "options": "C\u00f2n hi\u1ec7u l\u1ef1c\nH\u1ebft hi\u1ec7u l\u1ef1c\nS\u1eeda \u0111\u1ed5i/b\u1ed5 sung"
+  },
+  {
+   "fieldname": "ky_ra_soat",
+   "fieldtype": "Data",
+   "label": "K\u1ef3 r\u00e0 so\u00e1t g\u1ea7n nh\u1ea5t"
+  },
+  {
+   "fieldname": "tac_dong",
+   "fieldtype": "Small Text",
+   "label": "T\u00e1c \u0111\u1ed9ng (\u0111i\u1ec1u/QT/BM)"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-06-12 04:56:20.328336",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Van Ban PL",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB QLKH Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

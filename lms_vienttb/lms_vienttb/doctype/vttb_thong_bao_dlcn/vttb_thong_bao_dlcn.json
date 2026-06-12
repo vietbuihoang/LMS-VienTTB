@@ -1,0 +1,97 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:phien_ban",
+ "creation": "2026-06-12 04:56:19.848373",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "phien_ban",
+  "ngay_hieu_luc",
+  "trang_thai",
+  "noi_dung"
+ ],
+ "fields": [
+  {
+   "fieldname": "phien_ban",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Phi\u00ean b\u1ea3n",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "ngay_hieu_luc",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Ng\u00e0y hi\u1ec7u l\u1ef1c"
+  },
+  {
+   "default": "Hi\u1ec7u l\u1ef1c",
+   "fieldname": "trang_thai",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Tr\u1ea1ng th\u00e1i",
+   "options": "Hi\u1ec7u l\u1ef1c\nH\u1ebft hi\u1ec7u l\u1ef1c"
+  },
+  {
+   "fieldname": "noi_dung",
+   "fieldtype": "Text Editor",
+   "label": "N\u1ed9i dung (9 m\u1ee5c)"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-06-12 04:56:19.848373",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Thong Bao DLCN",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB DPO",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB QLKH Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

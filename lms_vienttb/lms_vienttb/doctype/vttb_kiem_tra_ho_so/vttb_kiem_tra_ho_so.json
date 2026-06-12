@@ -1,0 +1,123 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "KTHS-.#####",
+ "creation": "2026-06-12 04:56:19.429323",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "ho_so_lop",
+  "phan",
+  "nguoi_kiem",
+  "col1",
+  "ket_luan",
+  "sec1",
+  "doi_chieu",
+  "danh_muc_bo_sung"
+ ],
+ "fields": [
+  {
+   "fieldname": "ho_so_lop",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "H\u1ed3 s\u01a1 l\u1edbp",
+   "options": "VTTB Ho So Lop",
+   "reqd": 1
+  },
+  {
+   "fieldname": "phan",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Ph\u1ea7n",
+   "options": "A - T\u1ef1 ki\u1ec3m\nB - Ki\u1ec3m ch\u00e9o",
+   "reqd": 1
+  },
+  {
+   "fieldname": "nguoi_kiem",
+   "fieldtype": "Link",
+   "label": "Ng\u01b0\u1eddi ki\u1ec3m",
+   "options": "User"
+  },
+  {
+   "fieldname": "col1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ket_luan",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "K\u1ebft lu\u1eadn",
+   "options": "\u0110\u1ea1t\nC\u1ea7n b\u1ed5 sung"
+  },
+  {
+   "fieldname": "sec1",
+   "fieldtype": "Section Break",
+   "label": "\u0110\u1ed1i chi\u1ebfu (5 n\u1ed9i dung BM38)"
+  },
+  {
+   "description": "Chu\u1ed7i BM18-23-27-28-30; thu-h\u00f3a \u0111\u01a1n; ch\u1eef k\u00fd; DLCN; th\u1eddi h\u1ea1n",
+   "fieldname": "doi_chieu",
+   "fieldtype": "Small Text",
+   "label": "K\u1ebft qu\u1ea3 \u0111\u1ed1i chi\u1ebfu"
+  },
+  {
+   "fieldname": "danh_muc_bo_sung",
+   "fieldtype": "Small Text",
+   "label": "Danh m\u1ee5c c\u1ea7n b\u1ed5 sung + h\u1ea1n"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-06-12 04:56:19.429323",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Kiem Tra Ho So",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB QLKH Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB Chu Nhiem Lop",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

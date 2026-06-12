@@ -1,0 +1,60 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-06-12 04:56:19.554902",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "ho_so",
+  "nhom",
+  "thoi_han",
+  "het_han_ngay"
+ ],
+ "fields": [
+  {
+   "columns": 4,
+   "fieldname": "ho_so",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "H\u1ed3 s\u01a1",
+   "reqd": 1
+  },
+  {
+   "columns": 3,
+   "fieldname": "nhom",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Nh\u00f3m h\u1ed3 s\u01a1"
+  },
+  {
+   "columns": 2,
+   "fieldname": "thoi_han",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Th\u1eddi h\u1ea1n l\u01b0u",
+   "options": "5 n\u0103m\n10 n\u0103m\n20 n\u0103m\nV\u0129nh vi\u1ec5n"
+  },
+  {
+   "columns": 2,
+   "fieldname": "het_han_ngay",
+   "fieldtype": "Date",
+   "label": "H\u1ebft h\u1ea1n"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-06-12 04:56:19.554902",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Huy Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

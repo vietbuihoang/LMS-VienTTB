@@ -1,0 +1,99 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "KTNB-.#####",
+ "creation": "2026-06-12 04:56:20.181969",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "ky",
+  "pham_vi",
+  "phat_hien",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "ky",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "K\u1ef3 ki\u1ec3m tra",
+   "reqd": 1
+  },
+  {
+   "fieldname": "pham_vi",
+   "fieldtype": "Small Text",
+   "label": "Ph\u1ea1m vi (m\u1eabu kh\u00f3a)"
+  },
+  {
+   "fieldname": "phat_hien",
+   "fieldtype": "Table",
+   "label": "Ph\u00e1t hi\u1ec7n",
+   "options": "VTTB Phat Hien"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "VTTB Kiem Tra Noi Bo",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-06-12 04:56:20.181969",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Kiem Tra Noi Bo",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB QLKH Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB Vien Truong",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
