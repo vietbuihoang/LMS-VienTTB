@@ -74,6 +74,25 @@ class TestVTTBKhoaDaoTao(FrappeTestCase):
 		k.insert(ignore_permissions=True)
 		self.assertEqual(k.name, "K-TEST-3")
 
+	def test_submit_blocked_khi_thieu_du_toan(self):
+		"""Khóa nháp (sinh tự động) chưa hoàn thiện BM03 không được submit/khai giảng."""
+		ct = _make_ct("CT-SUB", ban_hanh=True)
+		gv = _make_gv("GV-SUB", "Đạt chuẩn")
+		k = self._khoa("K-SUB-1", ct.name, gv.name)
+		k.du_toan = []  # thiếu dự toán (bắt buộc trước khi submit)
+		k.insert(ignore_permissions=True)
+		with self.assertRaises(frappe.ValidationError):
+			k.submit()
+
+	def test_submit_ok_khi_du_bm03(self):
+		"""Đủ chủ nhiệm + giảng viên + dự toán → submit (khai giảng) được."""
+		ct = _make_ct("CT-SUB2", ban_hanh=True)
+		gv = _make_gv("GV-SUB2", "Đạt chuẩn")
+		k = self._khoa("K-SUB-2", ct.name, gv.name)
+		k.insert(ignore_permissions=True)
+		k.submit()
+		self.assertEqual(k.docstatus, 1)
+
 	def _make_chunhiem(self, email):
 		if not frappe.db.exists("User", email):
 			frappe.get_doc({

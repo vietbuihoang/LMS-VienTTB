@@ -11,6 +11,19 @@ class VTTBKhoaDaoTao(Document):
 		self.validate_chuong_trinh_ban_hanh()
 		self.validate_giang_vien_dat_chuan()
 
+	def before_submit(self):
+		"""Trước khai giảng (submit): hồ sơ BM03 phải hoàn thiện — có chủ nhiệm lớp,
+		giảng viên và dự toán (các trường relax reqd ở bước sinh tự động FR-02)."""
+		thieu = []
+		if not self.chu_nhiem_lop:
+			thieu.append("chủ nhiệm lớp")
+		if not self.giang_vien:
+			thieu.append("giảng viên (BM10)")
+		if not self.du_toan:
+			thieu.append("dự toán chi tiết")
+		if thieu:
+			frappe.throw(_("Chưa hoàn thiện hồ sơ khóa (BM03): thiếu {0}.").format(", ".join(thieu)))
+
 	def validate_chuong_trinh_ban_hanh(self):
 		"""Chặn cứng: chỉ mở khóa khi chương trình đã ban hành (Điều 13 TT 22/2013).
 		Proxy 'Đã ban hành' = chương trình đã submit (docstatus=1) và có Quyết định ban hành.
