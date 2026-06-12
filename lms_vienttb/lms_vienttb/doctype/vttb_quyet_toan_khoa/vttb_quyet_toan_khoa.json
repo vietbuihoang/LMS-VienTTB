@@ -1,0 +1,153 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "QTK-.#####",
+ "creation": "2026-06-12 00:44:08.578413",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "khoa_dao_tao",
+  "tong_doanh_thu",
+  "tong_chi",
+  "chenh_lech",
+  "sec1",
+  "ck_hoa_don_du",
+  "ck_hoan_ung",
+  "ck_khong_chi_ngoai",
+  "ghi_chu",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "khoa_dao_tao",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Kh\u00f3a \u0111\u00e0o t\u1ea1o",
+   "options": "VTTB Khoa Dao Tao",
+   "reqd": 1
+  },
+  {
+   "fieldname": "tong_doanh_thu",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "T\u1ed5ng doanh thu"
+  },
+  {
+   "fieldname": "tong_chi",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "T\u1ed5ng chi"
+  },
+  {
+   "fieldname": "chenh_lech",
+   "fieldtype": "Currency",
+   "label": "Ch\u00eanh l\u1ec7ch thu - chi",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sec1",
+   "fieldtype": "Section Break",
+   "label": "Checklist quy\u1ebft to\u00e1n"
+  },
+  {
+   "default": "0",
+   "fieldname": "ck_hoa_don_du",
+   "fieldtype": "Check",
+   "label": "100% kho\u1ea3n thu c\u00f3 h\u00f3a \u0111\u01a1n"
+  },
+  {
+   "default": "0",
+   "fieldname": "ck_hoan_ung",
+   "fieldtype": "Check",
+   "label": "Ho\u00e0n \u1ee9ng \u0111\u1ee7"
+  },
+  {
+   "default": "0",
+   "fieldname": "ck_khong_chi_ngoai",
+   "fieldtype": "Check",
+   "label": "Kh\u00f4ng chi ngo\u00e0i d\u1ef1 to\u00e1n ch\u01b0a duy\u1ec7t"
+  },
+  {
+   "fieldname": "ghi_chu",
+   "fieldtype": "Small Text",
+   "label": "Gi\u1ea3i tr\u00ecnh l\u1ec7ch d\u1ef1 to\u00e1n"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "VTTB Quyet Toan Khoa",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-06-12 00:44:08.578413",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Quyet Toan Khoa",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB TCKT Ke Toan",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB TCKT KTT",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB Vien Truong",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

@@ -2,6 +2,34 @@
  {
   "docstatus": 0,
   "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 00:44:09.222756",
+  "name": "Xác nhận tiến độ",
+  "workflow_action_name": "Xác nhận tiến độ"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 00:44:09.228693",
+  "name": "Lập phương án",
+  "workflow_action_name": "Lập phương án"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 00:44:09.230232",
+  "name": "Trình KTT",
+  "workflow_action_name": "Trình KTT"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 00:44:09.231875",
+  "name": "Duyệt chi hoàn",
+  "workflow_action_name": "Duyệt chi hoàn"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
   "modified": "2026-06-12 00:29:08.501598",
   "name": "Trình thẩm tra",
   "workflow_action_name": "Trình thẩm tra"

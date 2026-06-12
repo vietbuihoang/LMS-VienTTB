@@ -1,0 +1,125 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "HDDT-.######",
+ "creation": "2026-06-12 00:44:08.693752",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "sales_invoice",
+  "thao_tac",
+  "trang_thai",
+  "so_hoa_don",
+  "ma_cqt",
+  "col1",
+  "request",
+  "response",
+  "so_lan_retry"
+ ],
+ "fields": [
+  {
+   "fieldname": "sales_invoice",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Sales Invoice",
+   "options": "Sales Invoice"
+  },
+  {
+   "fieldname": "thao_tac",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Thao t\u00e1c",
+   "options": "Ph\u00e1t h\u00e0nh\n\u0110i\u1ec1u ch\u1ec9nh\nThay th\u1ebf"
+  },
+  {
+   "default": "\u0110ang g\u1eedi",
+   "fieldname": "trang_thai",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Tr\u1ea1ng th\u00e1i",
+   "options": "\u0110ang g\u1eedi\nTh\u00e0nh c\u00f4ng\nL\u1ed7i\nCh\u1edd retry"
+  },
+  {
+   "fieldname": "so_hoa_don",
+   "fieldtype": "Data",
+   "label": "S\u1ed1 h\u00f3a \u0111\u01a1n"
+  },
+  {
+   "fieldname": "ma_cqt",
+   "fieldtype": "Data",
+   "label": "M\u00e3 CQT"
+  },
+  {
+   "fieldname": "col1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "request",
+   "fieldtype": "Code",
+   "label": "Request"
+  },
+  {
+   "fieldname": "response",
+   "fieldtype": "Code",
+   "label": "Response"
+  },
+  {
+   "fieldname": "so_lan_retry",
+   "fieldtype": "Int",
+   "label": "S\u1ed1 l\u1ea7n retry"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-06-12 00:44:08.693752",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB HDDT Log",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB TCKT Ke Toan",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB TCKT KTT",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

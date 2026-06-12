@@ -1,0 +1,217 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "HP-.#####",
+ "creation": "2026-06-12 00:44:08.149793",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "sec1",
+  "khoa_dao_tao",
+  "dang_ky",
+  "ly_do",
+  "nguyen_vong",
+  "tai_khoan_nhan",
+  "col1",
+  "truoc_khai_giang",
+  "phan_tram_thoi_luong",
+  "so_tien_da_nop",
+  "sec2",
+  "muc_hoan_phan_tram",
+  "so_tien_hoan",
+  "col2",
+  "ck_tien",
+  "ck_hoa_don",
+  "ck_so_ke_toan",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "sec1",
+   "fieldtype": "Section Break",
+   "label": "\u0110\u1ec1 ngh\u1ecb (BM21)"
+  },
+  {
+   "fieldname": "khoa_dao_tao",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Kh\u00f3a \u0111\u00e0o t\u1ea1o",
+   "options": "VTTB Khoa Dao Tao",
+   "reqd": 1
+  },
+  {
+   "fieldname": "dang_ky",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "H\u1ecdc vi\u00ean (\u0111\u0103ng k\u00fd)",
+   "options": "VTTB Dang Ky Hoc Vien"
+  },
+  {
+   "fieldname": "ly_do",
+   "fieldtype": "Small Text",
+   "label": "L\u00fd do",
+   "reqd": 1
+  },
+  {
+   "fieldname": "nguyen_vong",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Nguy\u1ec7n v\u1ecdng",
+   "options": "Ho\u00e0n ph\u00ed\nChuy\u1ec3n kh\u00f3a\nB\u1ea3o l\u01b0u",
+   "reqd": 1
+  },
+  {
+   "fieldname": "tai_khoan_nhan",
+   "fieldtype": "Data",
+   "label": "T\u00e0i kho\u1ea3n nh\u1eadn ho\u00e0n"
+  },
+  {
+   "fieldname": "col1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "truoc_khai_giang",
+   "fieldtype": "Check",
+   "label": "Tr\u01b0\u1edbc khai gi\u1ea3ng \u2265 3 NLV"
+  },
+  {
+   "fieldname": "phan_tram_thoi_luong",
+   "fieldtype": "Percent",
+   "label": "% th\u1eddi l\u01b0\u1ee3ng \u0111\u00e3 h\u1ecdc"
+  },
+  {
+   "fieldname": "so_tien_da_nop",
+   "fieldtype": "Currency",
+   "label": "S\u1ed1 ti\u1ec1n \u0111\u00e3 n\u1ed9p"
+  },
+  {
+   "fieldname": "sec2",
+   "fieldtype": "Section Break",
+   "label": "X\u1eed l\u00fd (BM22) \u2014 t\u1ef1 t\u00ednh theo khung QT12"
+  },
+  {
+   "fieldname": "muc_hoan_phan_tram",
+   "fieldtype": "Percent",
+   "label": "M\u1ee9c ho\u00e0n (%)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "so_tien_hoan",
+   "fieldtype": "Currency",
+   "label": "S\u1ed1 ti\u1ec1n ho\u00e0n",
+   "read_only": 1
+  },
+  {
+   "fieldname": "col2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "ck_tien",
+   "fieldtype": "Check",
+   "label": "\u0110\u00e3 chi ho\u00e0n (Ti\u1ec1n)"
+  },
+  {
+   "default": "0",
+   "fieldname": "ck_hoa_don",
+   "fieldtype": "Check",
+   "label": "\u0110\u00e3 \u0111i\u1ec1u ch\u1ec9nh h\u00f3a \u0111\u01a1n"
+  },
+  {
+   "default": "0",
+   "fieldname": "ck_so_ke_toan",
+   "fieldtype": "Check",
+   "label": "\u0110\u00e3 h\u1ea1ch to\u00e1n gi\u1ea3m doanh thu"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "VTTB De Nghi Hoan Phi",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-06-12 00:44:08.149793",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB De Nghi Hoan Phi",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB TCKT Ke Toan",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB TCKT KTT",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB TTDT Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB Vien Truong",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

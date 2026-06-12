@@ -3,6 +3,60 @@
   "docstatus": 0,
   "doctype": "Workflow State",
   "icon": "",
+  "modified": "2026-06-12 00:44:09.197653",
+  "name": "Tiếp nhận",
+  "style": "Warning",
+  "workflow_state_name": "Tiếp nhận"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-12 00:44:09.206022",
+  "name": "TTĐT xác nhận tiến độ",
+  "style": "",
+  "workflow_state_name": "TTĐT xác nhận tiến độ"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-12 00:44:09.207561",
+  "name": "TCKT lập phương án",
+  "style": "",
+  "workflow_state_name": "TCKT lập phương án"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-12 00:44:09.208887",
+  "name": "KTT kiểm soát",
+  "style": "",
+  "workflow_state_name": "KTT kiểm soát"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-12 00:44:09.210097",
+  "name": "VT duyệt",
+  "style": "Info",
+  "workflow_state_name": "VT duyệt"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-12 00:44:09.211526",
+  "name": "Đã chi hoàn",
+  "style": "Success",
+  "workflow_state_name": "Đã chi hoàn"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
   "modified": "2026-06-12 00:29:08.474510",
   "name": "QLKH thẩm tra",
   "style": "",
