@@ -1,6 +1,8 @@
 # TỔNG KẾT PHIÊN LÀM VIỆC — XÂY DỰNG HỆ THỐNG LMS-VienTTB
 
-**Ngày:** 12/6/2026 · **Sản phẩm:** custom app `lms_vienttb` (Frappe v15) · **Kết quả:** 29 commit · 41 DocType · 60 test xanh · deploy verified.
+**Ngày:** 12/6/2026 · **Sản phẩm:** custom app `lms_vienttb` (Frappe v15) · **Kết quả:** 33 commit · **52 DocType · 68 test xanh** · deploy verified.
+
+> **Cập nhật cuối:** đã làm nốt 3 nhóm còn build được — (1) **9 DocType phụ** (BM25/38/39/41/46/47/48 + cung cấp dữ liệu + kho phôi); (2) **thu tiền** (Payment Entry + khớp cú pháp chuyển khoản); (3) **cầu nối e-learning** (đồng bộ điểm quiz LMS → đăng ký). Backend giờ ~**95% phạm vi BA**; phần còn lại CHỈ cần credentials/dữ liệu thật của Viện (adapter HĐĐT OI-04, Company ERPNext production, nội dung khóa LMS, định dạng sao kê ngân hàng).
 
 Tài liệu này tổng hợp **toàn bộ những gì đã làm trong phiên** và **những gì đang hoạt động**, để bàn giao và tiếp tục.
 
