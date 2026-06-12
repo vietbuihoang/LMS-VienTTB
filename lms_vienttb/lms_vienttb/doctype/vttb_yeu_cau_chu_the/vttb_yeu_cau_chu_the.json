@@ -1,0 +1,148 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "YCCT-.#####",
+ "creation": "2026-06-12 00:50:24.470222",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "chu_the",
+  "loai_yeu_cau",
+  "noi_dung",
+  "col1",
+  "xac_minh_danh_tinh",
+  "ket_qua",
+  "can_cu_tu_choi",
+  "pham_vi_he_thong",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "chu_the",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Ch\u1ee7 th\u1ec3 d\u1eef li\u1ec7u",
+   "reqd": 1
+  },
+  {
+   "fieldname": "loai_yeu_cau",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Lo\u1ea1i y\u00eau c\u1ea7u",
+   "options": "Cung c\u1ea5p b\u1ea3n sao\nCh\u1ec9nh s\u1eeda\nX\u00f3a\nR\u00fat \u0111\u1ed3ng \u00fd\nH\u1ea1n ch\u1ebf x\u1eed l\u00fd\nPh\u1ea3n \u0111\u1ed1i x\u1eed l\u00fd",
+   "reqd": 1
+  },
+  {
+   "fieldname": "noi_dung",
+   "fieldtype": "Small Text",
+   "label": "N\u1ed9i dung y\u00eau c\u1ea7u"
+  },
+  {
+   "fieldname": "col1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "xac_minh_danh_tinh",
+   "fieldtype": "Check",
+   "label": "\u0110\u00e3 x\u00e1c minh danh t\u00ednh"
+  },
+  {
+   "fieldname": "ket_qua",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "K\u1ebft qu\u1ea3 x\u1eed l\u00fd",
+   "options": "\nHo\u00e0n t\u1ea5t\nT\u1eeb ch\u1ed1i"
+  },
+  {
+   "depends_on": "eval:doc.ket_qua=='T\u1eeb ch\u1ed1i'",
+   "description": "B\u1eaft bu\u1ed9c khi t\u1eeb ch\u1ed1i",
+   "fieldname": "can_cu_tu_choi",
+   "fieldtype": "Small Text",
+   "label": "C\u0103n c\u1ee9 t\u1eeb ch\u1ed1i (\u0110i\u1ec1u 19 Lu\u1eadt 91/2025)"
+  },
+  {
+   "fieldname": "pham_vi_he_thong",
+   "fieldtype": "Small Text",
+   "label": "Ph\u1ea1m vi h\u1ec7 th\u1ed1ng t\u00e1c \u0111\u1ed9ng"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "VTTB Yeu Cau Chu The",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-06-12 00:50:24.470222",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Yeu Cau Chu The",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB DPO",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB QLKH Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB Vien Truong",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_views": 1
+}

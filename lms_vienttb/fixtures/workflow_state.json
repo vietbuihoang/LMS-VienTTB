@@ -3,6 +3,33 @@
   "docstatus": 0,
   "doctype": "Workflow State",
   "icon": "",
+  "modified": "2026-06-12 00:50:24.716653",
+  "name": "Xác minh danh tính",
+  "style": "",
+  "workflow_state_name": "Xác minh danh tính"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-12 00:50:24.733720",
+  "name": "Đang xử lý",
+  "style": "Info",
+  "workflow_state_name": "Đang xử lý"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-12 00:50:24.735059",
+  "name": "Hoàn tất",
+  "style": "Success",
+  "workflow_state_name": "Hoàn tất"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
   "modified": "2026-06-12 00:44:09.197653",
   "name": "Tiếp nhận",
   "style": "Warning",

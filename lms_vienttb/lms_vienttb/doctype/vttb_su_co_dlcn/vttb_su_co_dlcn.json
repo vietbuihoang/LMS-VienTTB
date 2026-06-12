@@ -1,0 +1,162 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "SCDL-.#####",
+ "creation": "2026-06-12 00:50:24.596013",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "loai_su_co",
+  "thoi_diem_phat_hien",
+  "he_thong_anh_huong",
+  "so_chu_the",
+  "col1",
+  "co_nhay_cam",
+  "muc_do",
+  "bao_cao_vt",
+  "bao_cao_co_quan",
+  "sec1",
+  "bien_phap_tuc_thoi",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "loai_su_co",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Lo\u1ea1i s\u1ef1 c\u1ed1",
+   "reqd": 1
+  },
+  {
+   "fieldname": "thoi_diem_phat_hien",
+   "fieldtype": "Datetime",
+   "label": "Th\u1eddi \u0111i\u1ec3m ph\u00e1t hi\u1ec7n"
+  },
+  {
+   "fieldname": "he_thong_anh_huong",
+   "fieldtype": "Small Text",
+   "label": "H\u1ec7 th\u1ed1ng/t\u1ec7p \u1ea3nh h\u01b0\u1edfng"
+  },
+  {
+   "fieldname": "so_chu_the",
+   "fieldtype": "Int",
+   "label": "S\u1ed1 ch\u1ee7 th\u1ec3 \u01b0\u1edbc t\u00ednh"
+  },
+  {
+   "fieldname": "col1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "co_nhay_cam",
+   "fieldtype": "Check",
+   "label": "C\u00f3 d\u1eef li\u1ec7u nh\u1ea1y c\u1ea3m"
+  },
+  {
+   "fieldname": "muc_do",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "M\u1ee9c \u0111\u1ed9",
+   "options": "Th\u1ea5p\nTrung b\u00ecnh\nCao\nNghi\u00eam tr\u1ecdng"
+  },
+  {
+   "default": "0",
+   "fieldname": "bao_cao_vt",
+   "fieldtype": "Check",
+   "label": "\u0110\u00e3 b\u00e1o VT (24 gi\u1edd)"
+  },
+  {
+   "default": "0",
+   "fieldname": "bao_cao_co_quan",
+   "fieldtype": "Check",
+   "label": "\u0110\u00e3 b\u00e1o c\u01a1 quan chuy\u00ean tr\u00e1ch"
+  },
+  {
+   "fieldname": "sec1",
+   "fieldtype": "Section Break",
+   "label": "Bi\u1ec7n ph\u00e1p"
+  },
+  {
+   "fieldname": "bien_phap_tuc_thoi",
+   "fieldtype": "Small Text",
+   "label": "Bi\u1ec7n ph\u00e1p t\u1ee9c th\u1eddi"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "VTTB Su Co DLCN",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-06-12 00:50:24.596013",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Su Co DLCN",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB DPO",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB QLKH Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB Vien Truong",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

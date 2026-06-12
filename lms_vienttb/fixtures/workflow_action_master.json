@@ -2,6 +2,27 @@
  {
   "docstatus": 0,
   "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 00:50:24.738039",
+  "name": "Xác minh",
+  "workflow_action_name": "Xác minh"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 00:50:24.743682",
+  "name": "Xử lý",
+  "workflow_action_name": "Xử lý"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 00:50:24.744917",
+  "name": "Hoàn tất",
+  "workflow_action_name": "Hoàn tất"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
   "modified": "2026-06-12 00:44:09.222756",
   "name": "Xác nhận tiến độ",
   "workflow_action_name": "Xác nhận tiến độ"

@@ -1,0 +1,155 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "HT-.#####",
+ "creation": "2026-06-12 00:50:24.350336",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "ten_su_kien",
+  "chu_de",
+  "tu_ngay",
+  "den_ngay",
+  "dia_diem",
+  "col1",
+  "so_tiet_quy_doi",
+  "da_thong_bao_byt",
+  "sec1",
+  "dai_bieu",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "ten_su_kien",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "T\u00ean s\u1ef1 ki\u1ec7n",
+   "reqd": 1
+  },
+  {
+   "fieldname": "chu_de",
+   "fieldtype": "Small Text",
+   "label": "Ch\u1ee7 \u0111\u1ec1"
+  },
+  {
+   "fieldname": "tu_ngay",
+   "fieldtype": "Date",
+   "label": "T\u1eeb ng\u00e0y"
+  },
+  {
+   "fieldname": "den_ngay",
+   "fieldtype": "Date",
+   "label": "\u0110\u1ebfn ng\u00e0y"
+  },
+  {
+   "fieldname": "dia_diem",
+   "fieldtype": "Data",
+   "label": "\u0110\u1ecba \u0111i\u1ec3m"
+  },
+  {
+   "fieldname": "col1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "so_tiet_quy_doi",
+   "fieldtype": "Int",
+   "label": "S\u1ed1 ti\u1ebft quy \u0111\u1ed5i d\u1ef1 ki\u1ebfn"
+  },
+  {
+   "default": "0",
+   "description": "Ch\u01b0a tick kh\u00f4ng cho m\u1edf \u0111\u0103ng k\u00fd (KTYK)",
+   "fieldname": "da_thong_bao_byt",
+   "fieldtype": "Check",
+   "label": "\u0110\u00e3 g\u1eedi th\u00f4ng b\u00e1o B\u1ed9 Y t\u1ebf (PL IV TT 32/2023)"
+  },
+  {
+   "fieldname": "sec1",
+   "fieldtype": "Section Break",
+   "label": "\u0110\u1ea1i bi\u1ec3u (\u0111i\u1ec3m danh v\u00e0o-ra)"
+  },
+  {
+   "fieldname": "dai_bieu",
+   "fieldtype": "Table",
+   "label": "Danh s\u00e1ch \u0111\u1ea1i bi\u1ec3u",
+   "options": "VTTB Hoi Thao Dai Bieu"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "VTTB Hoi Thao",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-06-12 00:50:24.350336",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Hoi Thao",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB QLKH Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB TTDT Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB CM Expert",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "ten_su_kien",
+ "track_changes": 1
+}
