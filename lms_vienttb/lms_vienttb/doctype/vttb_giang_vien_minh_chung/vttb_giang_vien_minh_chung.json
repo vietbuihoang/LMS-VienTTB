@@ -1,0 +1,59 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-06-12 08:59:57.967697",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "muc",
+  "co",
+  "file_dinh_kem",
+  "ghi_chu"
+ ],
+ "fields": [
+  {
+   "columns": 4,
+   "fieldname": "muc",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "M\u1ee5c minh ch\u1ee9ng",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "co",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "C\u00f3"
+  },
+  {
+   "columns": 3,
+   "fieldname": "file_dinh_kem",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "File \u0111\u00ednh k\u00e8m"
+  },
+  {
+   "fieldname": "ghi_chu",
+   "fieldtype": "Small Text",
+   "label": "Ghi ch\u00fa"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-06-12 08:59:57.967697",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Giang Vien Minh Chung",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

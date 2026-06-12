@@ -1,0 +1,125 @@
+{
+ "charts": [],
+ "content": "[{\"id\": \"hdr\", \"type\": \"header\", \"data\": {\"text\": \"<b>Qu\\u1ea3n l\\u00fd \\u0110\\u00e0o t\\u1ea1o \\u2014 LMS-VienTTB</b>\", \"col\": 12}}, {\"id\": \"b1288b3af8\", \"type\": \"card\", \"data\": {\"card_name\": \"K\\u1ebf ho\\u1ea1ch & Kh\\u00f3a h\\u1ecdc\", \"col\": 4}}, {\"id\": \"2d9b5646ab\", \"type\": \"card\", \"data\": {\"card_name\": \"Ch\\u01b0\\u01a1ng tr\\u00ecnh & T\\u00e0i li\\u1ec7u\", \"col\": 4}}, {\"id\": \"f39ebd8921\", \"type\": \"card\", \"data\": {\"card_name\": \"Gi\\u1ea3ng vi\\u00ean\", \"col\": 4}}]",
+ "creation": "2026-06-11 23:59:03.884370",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "hide_custom": 0,
+ "icon": "education",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Qu\u1ea3n l\u00fd \u0110\u00e0o t\u1ea1o",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "K\u1ebf ho\u1ea1ch & Kh\u00f3a h\u1ecdc",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Kh\u00f3a \u0111\u00e0o t\u1ea1o",
+   "link_count": 0,
+   "link_to": "VTTB Khoa Dao Tao",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\u0110\u1ec1 xu\u1ea5t m\u1edf kh\u00f3a",
+   "link_count": 0,
+   "link_to": "VTTB De Xuat Mo Khoa",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Ch\u01b0\u01a1ng tr\u00ecnh & T\u00e0i li\u1ec7u",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Ch\u01b0\u01a1ng tr\u00ecnh",
+   "link_count": 0,
+   "link_to": "VTTB Chuong Trinh",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "T\u00e0i li\u1ec7u",
+   "link_count": 0,
+   "link_to": "VTTB Tai Lieu",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Phi\u1ebfu th\u1ea9m \u0111\u1ecbnh",
+   "link_count": 0,
+   "link_to": "VTTB Phieu Tham Dinh",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Quy\u1ebft \u0111\u1ecbnh",
+   "link_count": 0,
+   "link_to": "VTTB Quyet Dinh",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Gi\u1ea3ng vi\u00ean",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Danh b\u1ea1 gi\u1ea3ng vi\u00ean",
+   "link_count": 0,
+   "link_to": "VTTB Giang Vien",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-06-11 23:59:03.884370",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "Qu\u1ea3n l\u00fd \u0110\u00e0o t\u1ea1o",
+ "number_cards": [],
+ "owner": "Administrator",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 0.0,
+ "shortcuts": [],
+ "title": "Qu\u1ea3n l\u00fd \u0110\u00e0o t\u1ea1o"
+}

@@ -1,0 +1,154 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "TL-.#####",
+ "creation": "2026-06-12 09:03:44.209848",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "ten_tai_lieu",
+  "chuong_trinh",
+  "phien_ban",
+  "col1",
+  "nguon",
+  "quyet_dinh_ban_hanh",
+  "trang_thai",
+  "sec1",
+  "file_chuan",
+  "bo_cau_hoi",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "ten_tai_lieu",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "T\u00ean t\u00e0i li\u1ec7u",
+   "reqd": 1
+  },
+  {
+   "fieldname": "chuong_trinh",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "D\u00f9ng cho ch\u01b0\u01a1ng tr\u00ecnh",
+   "options": "VTTB Chuong Trinh",
+   "reqd": 1
+  },
+  {
+   "default": "1.0",
+   "fieldname": "phien_ban",
+   "fieldtype": "Data",
+   "label": "Phi\u00ean b\u1ea3n",
+   "reqd": 1
+  },
+  {
+   "fieldname": "col1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "nguon",
+   "fieldtype": "Select",
+   "label": "Ngu\u1ed3n",
+   "options": "T\u1ef1 bi\u00ean so\u1ea1n\nS\u1eed d\u1ee5ng l\u1ea1i (k\u00e8m v\u0103n b\u1ea3n \u0111\u1ed3ng \u00fd)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "quyet_dinh_ban_hanh",
+   "fieldtype": "Link",
+   "label": "S\u1ed1 Q\u0110 + ng\u00e0y ban h\u00e0nh",
+   "options": "VTTB Quyet Dinh",
+   "reqd": 1
+  },
+  {
+   "default": "D\u1ef1 th\u1ea3o",
+   "fieldname": "trang_thai",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Tr\u1ea1ng th\u00e1i",
+   "options": "D\u1ef1 th\u1ea3o\n\u0110\u00e3 ban h\u00e0nh\nH\u1ebft l\u01b0u h\u00e0nh",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sec1",
+   "fieldtype": "Section Break",
+   "label": "T\u1ec7p"
+  },
+  {
+   "fieldname": "file_chuan",
+   "fieldtype": "Attach",
+   "label": "File chu\u1ea9n",
+   "reqd": 1
+  },
+  {
+   "fieldname": "bo_cau_hoi",
+   "fieldtype": "Attach",
+   "label": "B\u1ed9 c\u00e2u h\u1ecfi ki\u1ec3m tra (h\u1ea1n ch\u1ebf)"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "VTTB Tai Lieu",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-06-12 09:03:44.209848",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Tai Lieu",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB QLKH Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB CM Expert",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "ten_tai_lieu",
+ "track_changes": 1
+}

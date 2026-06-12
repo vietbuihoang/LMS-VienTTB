@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+node_modules/
+*.swp
+.idea/
+lms_vienttb/public/dist/

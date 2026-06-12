@@ -1,0 +1,101 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-11 23:59:02.748176",
+  "name": "Dự thảo",
+  "style": "Warning",
+  "workflow_state_name": "Dự thảo"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-11 23:59:03.053989",
+  "name": "QLKH thẩm định",
+  "style": "",
+  "workflow_state_name": "QLKH thẩm định"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-11 23:59:03.055734",
+  "name": "TCKT thẩm định giá",
+  "style": "",
+  "workflow_state_name": "TCKT thẩm định giá"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-11 23:59:03.057935",
+  "name": "Trình VT",
+  "style": "Info",
+  "workflow_state_name": "Trình VT"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-11 23:59:03.068594",
+  "name": "Đã phê duyệt",
+  "style": "Success",
+  "workflow_state_name": "Đã phê duyệt"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-11 23:59:03.070395",
+  "name": "Từ chối",
+  "style": "Danger",
+  "workflow_state_name": "Từ chối"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-11 23:59:03.667245",
+  "name": "Chờ thẩm định",
+  "style": "",
+  "workflow_state_name": "Chờ thẩm định"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-11 23:59:03.669181",
+  "name": "Đạt có chỉnh sửa",
+  "style": "",
+  "workflow_state_name": "Đạt có chỉnh sửa"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-11 23:59:03.670905",
+  "name": "Trình ban hành",
+  "style": "Info",
+  "workflow_state_name": "Trình ban hành"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-11 23:59:03.672668",
+  "name": "Đã ban hành",
+  "style": "Success",
+  "workflow_state_name": "Đã ban hành"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-11 23:59:03.674657",
+  "name": "Hết hiệu lực",
+  "style": "Danger",
+  "workflow_state_name": "Hết hiệu lực"
+ }
+]

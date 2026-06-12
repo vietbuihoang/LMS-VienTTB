@@ -1,0 +1,98 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-06-12 09:03:43.973994",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "stt",
+  "ten_bai",
+  "muc_tieu_bai",
+  "tong_tiet",
+  "tiet_lt",
+  "tiet_th",
+  "noi_dung_chinh",
+  "hoat_dong",
+  "hoc_lieu",
+  "luong_gia"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "stt",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "STT"
+  },
+  {
+   "columns": 3,
+   "fieldname": "ten_bai",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "T\u00ean b\u00e0i",
+   "reqd": 1
+  },
+  {
+   "fieldname": "muc_tieu_bai",
+   "fieldtype": "Small Text",
+   "label": "M\u1ee5c ti\u00eau b\u00e0i"
+  },
+  {
+   "columns": 1,
+   "fieldname": "tong_tiet",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "T\u1ed5ng ti\u1ebft"
+  },
+  {
+   "columns": 1,
+   "fieldname": "tiet_lt",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "LT"
+  },
+  {
+   "columns": 1,
+   "fieldname": "tiet_th",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "TH"
+  },
+  {
+   "fieldname": "noi_dung_chinh",
+   "fieldtype": "Small Text",
+   "label": "N\u1ed9i dung ch\u00ednh"
+  },
+  {
+   "fieldname": "hoat_dong",
+   "fieldtype": "Small Text",
+   "label": "Ho\u1ea1t \u0111\u1ed9ng d\u1ea1y-h\u1ecdc"
+  },
+  {
+   "fieldname": "hoc_lieu",
+   "fieldtype": "Small Text",
+   "label": "H\u1ecdc li\u1ec7u \u2013 thi\u1ebft b\u1ecb"
+  },
+  {
+   "fieldname": "luong_gia",
+   "fieldtype": "Small Text",
+   "label": "Ph\u01b0\u01a1ng ph\u00e1p l\u01b0\u1ee3ng gi\u00e1"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-06-12 09:03:43.973994",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Bai Hoc",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

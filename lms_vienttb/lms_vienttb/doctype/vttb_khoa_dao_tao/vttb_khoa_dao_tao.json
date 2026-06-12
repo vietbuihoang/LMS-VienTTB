@@ -1,0 +1,331 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:ma_khoa",
+ "creation": "2026-06-12 09:11:00.844244",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "sec_cb",
+  "ma_khoa",
+  "ten_khoa",
+  "de_xuat",
+  "chuong_trinh",
+  "col_cb",
+  "loai_hinh",
+  "loai_hinh_phu",
+  "hinh_thuc",
+  "loai_van_ban_xn",
+  "sec_tg",
+  "tu_ngay",
+  "den_ngay",
+  "dia_diem",
+  "col_tg",
+  "so_hv_toi_thieu",
+  "so_hv_toi_da",
+  "muc_thu",
+  "sec_lop",
+  "chu_nhiem_lop",
+  "student_group",
+  "lms_batch",
+  "col_lop",
+  "trang_thai_van_hanh",
+  "sec_gv",
+  "giang_vien",
+  "sec_dt",
+  "du_toan",
+  "sec_cl",
+  "checklist_chuan_bi",
+  "phuong_an_du_phong",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "sec_cb",
+   "fieldtype": "Section Break",
+   "label": "Th\u00f4ng tin kh\u00f3a"
+  },
+  {
+   "description": "[m\u00e3 CT]-[YY]-[##], vd QLTBYT48-26-01",
+   "fieldname": "ma_khoa",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "M\u00e3 kh\u00f3a",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "ten_khoa",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "T\u00ean kh\u00f3a \u0111\u00e0o t\u1ea1o",
+   "reqd": 1
+  },
+  {
+   "description": "Ngu\u1ed3n sinh ra kh\u00f3a (FR-02)",
+   "fieldname": "de_xuat",
+   "fieldtype": "Link",
+   "label": "\u0110\u1ec1 xu\u1ea5t m\u1edf kh\u00f3a",
+   "options": "VTTB De Xuat Mo Khoa"
+  },
+  {
+   "description": "Validate tr\u1ea1ng th\u00e1i \u0110\u00e3 ban h\u00e0nh (Phase 2)",
+   "fieldname": "chuong_trinh",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Ch\u01b0\u01a1ng tr\u00ecnh \u00e1p d\u1ee5ng",
+   "options": "VTTB Chuong Trinh",
+   "reqd": 1
+  },
+  {
+   "fieldname": "col_cb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "loai_hinh",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Lo\u1ea1i h\u00ecnh",
+   "options": "A1 - \u0110TLT c\u00e1n b\u1ed9 y t\u1ebf\nA2 - B\u1ed3i d\u01b0\u1ee1ng/c\u1eadp nh\u1eadt\nA3 - T\u1eadp hu\u1ea5n ng\u1eafn h\u1ea1n\nA4 - \u0110\u00e0o t\u1ea1o ki\u1ec3m \u0111\u1ecbnh vi\u00ean\nA5 - H\u1ed9i th\u1ea3o/t\u1ecda \u0111\u00e0m\nA6 - \u0110\u00e0o t\u1ea1o \u0111\u1eb7t h\u00e0ng\nA7 - \u0110\u00e0o t\u1ea1o l\u01b0u \u0111\u1ed9ng\nA8 - Ph\u1ed1i h\u1ee3p/li\u00ean k\u1ebft",
+   "reqd": 1
+  },
+  {
+   "fieldname": "loai_hinh_phu",
+   "fieldtype": "Select",
+   "label": "Lo\u1ea1i h\u00ecnh ph\u1ee5 (lo\u1ea1i k\u00e9p)",
+   "options": "\nA1 - \u0110TLT c\u00e1n b\u1ed9 y t\u1ebf\nA2 - B\u1ed3i d\u01b0\u1ee1ng/c\u1eadp nh\u1eadt\nA3 - T\u1eadp hu\u1ea5n ng\u1eafn h\u1ea1n\nA4 - \u0110\u00e0o t\u1ea1o ki\u1ec3m \u0111\u1ecbnh vi\u00ean\nA5 - H\u1ed9i th\u1ea3o/t\u1ecda \u0111\u00e0m\nA6 - \u0110\u00e0o t\u1ea1o \u0111\u1eb7t h\u00e0ng\nA7 - \u0110\u00e0o t\u1ea1o l\u01b0u \u0111\u1ed9ng\nA8 - Ph\u1ed1i h\u1ee3p/li\u00ean k\u1ebft"
+  },
+  {
+   "fieldname": "hinh_thuc",
+   "fieldtype": "Select",
+   "label": "H\u00ecnh th\u1ee9c t\u1ed5 ch\u1ee9c",
+   "options": "T\u1ea1i Vi\u1ec7n\nL\u01b0u \u0111\u1ed9ng\nTr\u1ef1c tuy\u1ebfn\nK\u1ebft h\u1ee3p",
+   "reqd": 1
+  },
+  {
+   "fieldname": "loai_van_ban_xn",
+   "fieldtype": "Select",
+   "label": "Lo\u1ea1i v\u0103n b\u1ea3n x\u00e1c nh\u1eadn",
+   "options": "C1\nC2\nC3\nC4\nC5"
+  },
+  {
+   "fieldname": "sec_tg",
+   "fieldtype": "Section Break",
+   "label": "Th\u1eddi gian \u2013 quy m\u00f4 \u2013 m\u1ee9c thu"
+  },
+  {
+   "fieldname": "tu_ngay",
+   "fieldtype": "Date",
+   "label": "T\u1eeb ng\u00e0y",
+   "reqd": 1
+  },
+  {
+   "fieldname": "den_ngay",
+   "fieldtype": "Date",
+   "label": "\u0110\u1ebfn ng\u00e0y",
+   "reqd": 1
+  },
+  {
+   "fieldname": "dia_diem",
+   "fieldtype": "Data",
+   "label": "\u0110\u1ecba \u0111i\u1ec3m",
+   "reqd": 1
+  },
+  {
+   "fieldname": "col_tg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "20",
+   "fieldname": "so_hv_toi_thieu",
+   "fieldtype": "Int",
+   "label": "S\u1ed1 HV t\u1ed1i thi\u1ec3u",
+   "reqd": 1
+  },
+  {
+   "default": "40",
+   "fieldname": "so_hv_toi_da",
+   "fieldtype": "Int",
+   "label": "S\u1ed1 HV t\u1ed1i \u0111a",
+   "reqd": 1
+  },
+  {
+   "description": "T\u1eeb ph\u01b0\u01a1ng \u00e1n gi\u00e1 \u0111\u00e3 duy\u1ec7t \u2014 ngu\u1ed3n duy nh\u1ea5t cho BM13, h\u00f3a \u0111\u01a1n",
+   "fieldname": "muc_thu",
+   "fieldtype": "Currency",
+   "label": "M\u1ee9c thu (\u0111\u1ed3ng/HV)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sec_lop",
+   "fieldtype": "Section Break",
+   "label": "L\u1edbp & n\u1ec1n t\u1ea3ng"
+  },
+  {
+   "description": "C\u0103n c\u1ee9 ph\u00e2n quy\u1ec1n row-level",
+   "fieldname": "chu_nhiem_lop",
+   "fieldtype": "Link",
+   "label": "Ch\u1ee7 nhi\u1ec7m l\u1edbp",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "description": "Sinh t\u1ef1 \u0111\u1ed9ng khi ch\u1ed1t BM18",
+   "fieldname": "student_group",
+   "fieldtype": "Link",
+   "label": "L\u1edbp (Student Group)",
+   "options": "Student Group"
+  },
+  {
+   "description": "V\u1edbi kh\u00f3a tr\u1ef1c tuy\u1ebfn/k\u1ebft h\u1ee3p",
+   "fieldname": "lms_batch",
+   "fieldtype": "Link",
+   "label": "LMS Batch",
+   "options": "LMS Batch"
+  },
+  {
+   "fieldname": "col_lop",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Chu\u1ea9n b\u1ecb",
+   "fieldname": "trang_thai_van_hanh",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Tr\u1ea1ng th\u00e1i",
+   "options": "Chu\u1ea9n b\u1ecb\nTuy\u1ec3n sinh\n\u0110ang h\u1ecdc\nK\u1ebft th\u00fac\nQuy\u1ebft to\u00e1n xong\n\u0110\u00e3 kh\u00e9p h\u1ed3 s\u01a1",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sec_gv",
+   "fieldtype": "Section Break",
+   "label": "Gi\u1ea3ng vi\u00ean (BM10)"
+  },
+  {
+   "fieldname": "giang_vien",
+   "fieldtype": "Table",
+   "label": "Danh s\u00e1ch gi\u1ea3ng vi\u00ean",
+   "options": "VTTB Khoa GV Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sec_dt",
+   "fieldtype": "Section Break",
+   "label": "D\u1ef1 to\u00e1n chi ti\u1ebft"
+  },
+  {
+   "fieldname": "du_toan",
+   "fieldtype": "Table",
+   "label": "D\u1ef1 to\u00e1n theo kho\u1ea3n m\u1ee5c",
+   "options": "VTTB Du Toan Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sec_cl",
+   "fieldtype": "Section Break",
+   "label": "Chu\u1ea9n b\u1ecb & d\u1ef1 ph\u00f2ng"
+  },
+  {
+   "fieldname": "checklist_chuan_bi",
+   "fieldtype": "Table",
+   "label": "Checklist chu\u1ea9n b\u1ecb/l\u01b0u \u0111\u1ed9ng/KTYK",
+   "options": "VTTB Khoa Checklist Item"
+  },
+  {
+   "fieldname": "phuong_an_du_phong",
+   "fieldtype": "Small Text",
+   "label": "Ph\u01b0\u01a1ng \u00e1n d\u1ef1 ph\u00f2ng s\u1ef1 c\u1ed1"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "VTTB Khoa Dao Tao",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-06-12 09:11:00.844244",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Khoa Dao Tao",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB TTDT Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB Chu Nhiem Lop",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB QLKH Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB Vien Truong",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "ten_khoa",
+ "track_changes": 1,
+ "track_views": 1
+}

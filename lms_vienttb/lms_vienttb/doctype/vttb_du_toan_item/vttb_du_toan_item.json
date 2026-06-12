@@ -1,0 +1,51 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-06-12 09:11:00.452201",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "khoan_muc",
+  "du_toan",
+  "ghi_chu"
+ ],
+ "fields": [
+  {
+   "columns": 4,
+   "fieldname": "khoan_muc",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Kho\u1ea3n m\u1ee5c",
+   "options": "Th\u00f9 lao GV/tr\u1ee3 gi\u1ea3ng\nIn t\u00e0i li\u1ec7u \u2013 VPP\nV\u1eadt t\u01b0 \u2013 thi\u1ebft b\u1ecb TH\nThu\u00ea h\u1ed9i tr\u01b0\u1eddng/chi l\u01b0u \u0111\u1ed9ng\nChi qu\u1ea3n l\u00fd \u2013 kh\u00e1nh ti\u1ebft\nChi kh\u00e1c\nD\u1ef1 ph\u00f2ng",
+   "reqd": 1
+  },
+  {
+   "columns": 3,
+   "fieldname": "du_toan",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "D\u1ef1 to\u00e1n"
+  },
+  {
+   "fieldname": "ghi_chu",
+   "fieldtype": "Small Text",
+   "label": "Ghi ch\u00fa"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-06-12 09:11:00.452201",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Du Toan Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

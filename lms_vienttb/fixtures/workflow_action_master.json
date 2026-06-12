@@ -1,0 +1,86 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-11 23:59:03.083279",
+  "name": "Trình thẩm định",
+  "workflow_action_name": "Trình thẩm định"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-11 23:59:03.107463",
+  "name": "Đạt điều kiện",
+  "workflow_action_name": "Đạt điều kiện"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-11 23:59:03.109136",
+  "name": "Đạt giá",
+  "workflow_action_name": "Đạt giá"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-11 23:59:03.110426",
+  "name": "Phê duyệt",
+  "workflow_action_name": "Phê duyệt"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-11 23:59:03.111702",
+  "name": "Từ chối",
+  "workflow_action_name": "Từ chối"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-11 23:59:03.113187",
+  "name": "Sửa lại",
+  "workflow_action_name": "Sửa lại"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-11 23:59:03.677869",
+  "name": "Gửi thẩm định",
+  "workflow_action_name": "Gửi thẩm định"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-11 23:59:03.680665",
+  "name": "Đạt có chỉnh sửa",
+  "workflow_action_name": "Đạt có chỉnh sửa"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-11 23:59:03.683123",
+  "name": "Đạt",
+  "workflow_action_name": "Đạt"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-11 23:59:03.685024",
+  "name": "Hoàn thiện",
+  "workflow_action_name": "Hoàn thiện"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-11 23:59:03.686918",
+  "name": "Ban hành",
+  "workflow_action_name": "Ban hành"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-11 23:59:03.689182",
+  "name": "Hết hiệu lực",
+  "workflow_action_name": "Hết hiệu lực"
+ }
+]

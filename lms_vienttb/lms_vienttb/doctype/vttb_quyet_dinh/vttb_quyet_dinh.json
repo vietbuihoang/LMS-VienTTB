@@ -1,0 +1,183 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:QD-{loai_qd_ma}-{#####}",
+ "creation": "2026-06-12 09:03:43.136914",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "loai_qd",
+  "loai_qd_ma",
+  "so_van_ban",
+  "ngay_ky",
+  "col1",
+  "nguoi_ky",
+  "file_uy_quyen",
+  "sec1",
+  "trich_yeu",
+  "can_cu",
+  "doi_tuong_type",
+  "doi_tuong",
+  "file_ban_chinh",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "loai_qd",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Lo\u1ea1i quy\u1ebft \u0111\u1ecbnh",
+   "options": "Ban h\u00e0nh ch\u01b0\u01a1ng tr\u00ecnh-t\u00e0i li\u1ec7u\nM\u1edf l\u1edbp\nThu h\u1ed3i ch\u1ee9ng ch\u1ec9\nKh\u00e1c",
+   "reqd": 1
+  },
+  {
+   "default": "CT",
+   "description": "Ph\u1ee5c v\u1ee5 autoname",
+   "fieldname": "loai_qd_ma",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "M\u00e3 lo\u1ea1i"
+  },
+  {
+   "description": "[s\u1ed1]/Q\u0110-VTTBCTYT \u2014 HCTH c\u1ea5p",
+   "fieldname": "so_van_ban",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "S\u1ed1 v\u0103n b\u1ea3n"
+  },
+  {
+   "fieldname": "ngay_ky",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Ng\u00e0y k\u00fd"
+  },
+  {
+   "fieldname": "col1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "nguoi_ky",
+   "fieldtype": "Link",
+   "label": "Ng\u01b0\u1eddi k\u00fd",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "file_uy_quyen",
+   "fieldtype": "Attach",
+   "label": "V\u0103n b\u1ea3n \u1ee7y quy\u1ec1n (n\u1ebfu c\u00f3)"
+  },
+  {
+   "fieldname": "sec1",
+   "fieldtype": "Section Break",
+   "label": "N\u1ed9i dung"
+  },
+  {
+   "fieldname": "trich_yeu",
+   "fieldtype": "Data",
+   "label": "Tr\u00edch y\u1ebfu",
+   "reqd": 1
+  },
+  {
+   "description": "M\u1eabu s\u1eb5n theo BM09 (th\u1ec3 th\u1ee9c N\u0110 30/2020)",
+   "fieldname": "can_cu",
+   "fieldtype": "Text Editor",
+   "label": "Ph\u1ea7n c\u0103n c\u1ee9"
+  },
+  {
+   "fieldname": "doi_tuong_type",
+   "fieldtype": "Link",
+   "label": "Lo\u1ea1i \u0111\u1ed1i t\u01b0\u1ee3ng k\u00e8m theo",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "doi_tuong",
+   "fieldtype": "Dynamic Link",
+   "label": "\u0110\u1ed1i t\u01b0\u1ee3ng k\u00e8m theo",
+   "options": "doi_tuong_type"
+  },
+  {
+   "fieldname": "file_ban_chinh",
+   "fieldtype": "Attach",
+   "label": "B\u1ea3n scan c\u00f3 d\u1ea5u"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "VTTB Quyet Dinh",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-06-12 09:03:43.136914",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Quyet Dinh",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB QLKH Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB HCTH Van Thu",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB Vien Truong",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "trich_yeu",
+ "track_changes": 1
+}

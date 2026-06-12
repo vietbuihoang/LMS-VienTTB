@@ -1,0 +1,232 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:ma_gv",
+ "creation": "2026-06-12 08:59:58.130179",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "sec_co_ban",
+  "ma_gv",
+  "ho_ten",
+  "hoc_ham_hoc_vi",
+  "col_cb",
+  "loai_gv",
+  "don_vi",
+  "trinh_do",
+  "sec_chuyen_de",
+  "chuyen_de",
+  "minh_chung",
+  "sec_trang_thai",
+  "trang_thai",
+  "tccb_xac_nhan",
+  "tccb_nguoi",
+  "col_ts",
+  "diem_danh_gia_tb",
+  "ngay_cap_nhat_ho_so",
+  "sec_tt",
+  "thong_tin_thanh_toan",
+  "instructor"
+ ],
+ "fields": [
+  {
+   "fieldname": "sec_co_ban",
+   "fieldtype": "Section Break",
+   "label": "Th\u00f4ng tin c\u01a1 b\u1ea3n"
+  },
+  {
+   "description": "GV-CH-### (c\u01a1 h\u1eefu) / GV-TG-### (th\u1ec9nh gi\u1ea3ng)",
+   "fieldname": "ma_gv",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "M\u00e3 gi\u1ea3ng vi\u00ean",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "ho_ten",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "H\u1ecd t\u00ean",
+   "reqd": 1
+  },
+  {
+   "fieldname": "hoc_ham_hoc_vi",
+   "fieldtype": "Data",
+   "label": "H\u1ecdc h\u00e0m/h\u1ecdc v\u1ecb"
+  },
+  {
+   "fieldname": "col_cb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "loai_gv",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Lo\u1ea1i",
+   "options": "C\u01a1 h\u1eefu\nTh\u1ec9nh gi\u1ea3ng",
+   "reqd": 1
+  },
+  {
+   "fieldname": "don_vi",
+   "fieldtype": "Data",
+   "label": "\u0110\u01a1n v\u1ecb c\u00f4ng t\u00e1c",
+   "reqd": 1
+  },
+  {
+   "fieldname": "trinh_do",
+   "fieldtype": "Select",
+   "label": "Tr\u00ecnh \u0111\u1ed9 chuy\u00ean m\u00f4n",
+   "options": "Trung c\u1ea5p\nCao \u0111\u1eb3ng\n\u0110\u1ea1i h\u1ecdc\nTh\u1ea1c s\u0129\nChuy\u00ean khoa I\nChuy\u00ean khoa II\nTi\u1ebfn s\u0129"
+  },
+  {
+   "fieldname": "sec_chuyen_de",
+   "fieldtype": "Section Break",
+   "label": "Chuy\u00ean \u0111\u1ec1 & minh ch\u1ee9ng"
+  },
+  {
+   "description": "\u0110\u1ed1i chi\u1ebfu khi ph\u00e2n c\u00f4ng kh\u00f3a (BM10)",
+   "fieldname": "chuyen_de",
+   "fieldtype": "Small Text",
+   "label": "Nh\u00f3m chuy\u00ean \u0111\u1ec1 \u0111\u0103ng k\u00fd gi\u1ea3ng"
+  },
+  {
+   "fieldname": "minh_chung",
+   "fieldtype": "Table",
+   "label": "Checklist minh ch\u1ee9ng \u0111\u1ea1t chu\u1ea9n (BM11)",
+   "options": "VTTB Giang Vien Minh Chung",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sec_trang_thai",
+   "fieldtype": "Section Break",
+   "label": "Tr\u1ea1ng th\u00e1i & x\u00e1c nh\u1eadn"
+  },
+  {
+   "default": "Ch\u1edd duy\u1ec7t",
+   "fieldname": "trang_thai",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Tr\u1ea1ng th\u00e1i",
+   "options": "Ch\u1edd duy\u1ec7t\n\u0110\u1ea1t chu\u1ea9n\nT\u1ea1m d\u1eebng\nLo\u1ea1i kh\u1ecfi danh b\u1ea1",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "tccb_xac_nhan",
+   "fieldtype": "Check",
+   "label": "TCCB x\u00e1c nh\u1eadn (c\u01a1 h\u1eefu)"
+  },
+  {
+   "depends_on": "eval:doc.tccb_xac_nhan",
+   "fieldname": "tccb_nguoi",
+   "fieldtype": "Link",
+   "label": "Ng\u01b0\u1eddi x\u00e1c nh\u1eadn (TCCB)",
+   "options": "User"
+  },
+  {
+   "fieldname": "col_ts",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "T\u1ef1 c\u1eadp nh\u1eadt t\u1eeb BM33 sau m\u1ed7i kh\u00f3a",
+   "fieldname": "diem_danh_gia_tb",
+   "fieldtype": "Float",
+   "label": "\u0110i\u1ec3m \u0111\u00e1nh gi\u00e1 trung b\u00ecnh",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ngay_cap_nhat_ho_so",
+   "fieldtype": "Date",
+   "label": "Ng\u00e0y c\u1eadp nh\u1eadt h\u1ed3 s\u01a1 g\u1ea7n nh\u1ea5t",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sec_tt",
+   "fieldtype": "Section Break",
+   "label": "Th\u00f4ng tin thanh to\u00e1n (h\u1ea1n ch\u1ebf)"
+  },
+  {
+   "description": "permlevel 1 \u2014 ch\u1ec9 TCKT \u0111\u1ecdc (FR-21)",
+   "fieldname": "thong_tin_thanh_toan",
+   "fieldtype": "Small Text",
+   "label": "TK ng\u00e2n h\u00e0ng / MST c\u00e1 nh\u00e2n",
+   "permlevel": 1
+  },
+  {
+   "description": "\u0110\u1ec3 x\u1ebfp l\u1ecbch Course Schedule",
+   "fieldname": "instructor",
+   "fieldtype": "Link",
+   "label": "Li\u00ean k\u1ebft Instructor (Education)",
+   "options": "Instructor"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-06-12 08:59:58.130179",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Giang Vien",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB TTDT Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB QLKH Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB TCCB",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "ho_ten",
+ "track_changes": 1,
+ "track_views": 1
+}
