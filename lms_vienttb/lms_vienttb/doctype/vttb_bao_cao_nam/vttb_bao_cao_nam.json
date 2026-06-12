@@ -1,0 +1,167 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:BCN-{nam}",
+ "creation": "2026-06-12 01:00:35.121930",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "nam",
+  "noi_nhan",
+  "sec1",
+  "tong_so_khoa",
+  "tong_cc",
+  "tong_c1",
+  "tong_c2_c3",
+  "col1",
+  "tong_c4",
+  "tong_thu_hoi",
+  "sec2",
+  "noi_dung",
+  "so_qd",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "nam",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "N\u0103m b\u00e1o c\u00e1o",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "default": "C\u1ee5c KHCN&\u0110T - B\u1ed9 Y t\u1ebf",
+   "fieldname": "noi_nhan",
+   "fieldtype": "Data",
+   "label": "N\u01a1i nh\u1eadn"
+  },
+  {
+   "fieldname": "sec1",
+   "fieldtype": "Section Break",
+   "label": "S\u1ed1 li\u1ec7u t\u1ef1 t\u1ed5ng h\u1ee3p"
+  },
+  {
+   "fieldname": "tong_so_khoa",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "T\u1ed5ng s\u1ed1 kh\u00f3a",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tong_cc",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "T\u1ed5ng v\u0103n b\u1ea3n \u0111\u00e3 c\u1ea5p",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tong_c1",
+   "fieldtype": "Int",
+   "label": "C1 (Ch\u1ee9ng ch\u1ec9 \u0110TLT)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tong_c2_c3",
+   "fieldtype": "Int",
+   "label": "C2/C3 (GCN)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "col1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tong_c4",
+   "fieldtype": "Int",
+   "label": "C4 (Gi\u1ea5y x\u00e1c nh\u1eadn)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tong_thu_hoi",
+   "fieldtype": "Int",
+   "label": "\u0110\u00e3 thu h\u1ed3i",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sec2",
+   "fieldtype": "Section Break",
+   "label": "N\u1ed9i dung b\u00e1o c\u00e1o (5 ph\u1ea7n TT 26/2020)"
+  },
+  {
+   "fieldname": "noi_dung",
+   "fieldtype": "Text Editor",
+   "label": "N\u1ed9i dung"
+  },
+  {
+   "fieldname": "so_qd",
+   "fieldtype": "Data",
+   "label": "S\u1ed1 v\u0103n b\u1ea3n ph\u00e1t h\u00e0nh"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "VTTB Bao Cao Nam",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-06-12 01:00:35.121930",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Bao Cao Nam",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB QLKH Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB Vien Truong",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
