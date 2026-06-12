@@ -1,0 +1,152 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "KN-.#####",
+ "creation": "2026-06-12 00:57:24.103254",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "nguoi_phan_anh",
+  "khoa_dao_tao",
+  "phan_loai",
+  "kenh",
+  "col1",
+  "ngay_tiep_nhan",
+  "han_xu_ly",
+  "trang_thai",
+  "sec1",
+  "noi_dung",
+  "ket_luan"
+ ],
+ "fields": [
+  {
+   "fieldname": "nguoi_phan_anh",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Ng\u01b0\u1eddi ph\u1ea3n \u00e1nh"
+  },
+  {
+   "fieldname": "khoa_dao_tao",
+   "fieldtype": "Link",
+   "label": "Kh\u00f3a li\u00ean quan",
+   "options": "VTTB Khoa Dao Tao"
+  },
+  {
+   "fieldname": "phan_loai",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Ph\u00e2n lo\u1ea1i",
+   "options": "H\u1ecdc thu\u1eadt\nT\u00e0i ch\u00ednh\nH\u00e0nh vi\nDLCN"
+  },
+  {
+   "fieldname": "kenh",
+   "fieldtype": "Select",
+   "label": "K\u00eanh ti\u1ebfp nh\u1eadn",
+   "options": "Tr\u1ef1c ti\u1ebfp\n\u0110i\u1ec7n tho\u1ea1i\nEmail\nWeb Form\nV\u0103n b\u1ea3n"
+  },
+  {
+   "fieldname": "col1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ngay_tiep_nhan",
+   "fieldtype": "Date",
+   "label": "Ng\u00e0y ti\u1ebfp nh\u1eadn"
+  },
+  {
+   "fieldname": "han_xu_ly",
+   "fieldtype": "Date",
+   "label": "H\u1ea1n x\u1eed l\u00fd"
+  },
+  {
+   "default": "Ti\u1ebfp nh\u1eadn",
+   "fieldname": "trang_thai",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Tr\u1ea1ng th\u00e1i",
+   "options": "Ti\u1ebfp nh\u1eadn\n\u0110ang x\u00e1c minh\n\u0110\u00e3 k\u1ebft lu\u1eadn\n\u0110\u00e3 tr\u1ea3 l\u1eddi"
+  },
+  {
+   "fieldname": "sec1",
+   "fieldtype": "Section Break",
+   "label": "N\u1ed9i dung & x\u1eed l\u00fd"
+  },
+  {
+   "fieldname": "noi_dung",
+   "fieldtype": "Small Text",
+   "label": "N\u1ed9i dung ph\u1ea3n \u00e1nh",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ket_luan",
+   "fieldtype": "Small Text",
+   "label": "K\u1ebft lu\u1eadn + ph\u01b0\u01a1ng \u00e1n"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-06-12 00:57:24.103254",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Khieu Nai",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB QLKH Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB TTDT Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB Vien Truong",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

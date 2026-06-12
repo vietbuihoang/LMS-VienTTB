@@ -1,0 +1,165 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "KS-.######",
+ "creation": "2026-06-12 00:57:23.992586",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "khoa_dao_tao",
+  "an_danh",
+  "sec1",
+  "tc_noi_dung",
+  "tc_tai_lieu",
+  "tc_gv_chuyen_mon",
+  "tc_gv_phuong_phap",
+  "tc_thuc_hanh",
+  "col1",
+  "tc_to_chuc",
+  "tc_co_so",
+  "tc_thu_tuc",
+  "tc_ky_vong",
+  "sec2",
+  "y_kien",
+  "dong_y_lien_he"
+ ],
+ "fields": [
+  {
+   "fieldname": "khoa_dao_tao",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Kh\u00f3a \u0111\u00e0o t\u1ea1o",
+   "options": "VTTB Khoa Dao Tao",
+   "reqd": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "an_danh",
+   "fieldtype": "Check",
+   "label": "\u1ea8n danh"
+  },
+  {
+   "fieldname": "sec1",
+   "fieldtype": "Section Break",
+   "label": "9 ti\u00eau ch\u00ed (thang 5)"
+  },
+  {
+   "fieldname": "tc_noi_dung",
+   "fieldtype": "Rating",
+   "label": "N\u1ed9i dung"
+  },
+  {
+   "fieldname": "tc_tai_lieu",
+   "fieldtype": "Rating",
+   "label": "T\u00e0i li\u1ec7u"
+  },
+  {
+   "fieldname": "tc_gv_chuyen_mon",
+   "fieldtype": "Rating",
+   "label": "GV chuy\u00ean m\u00f4n"
+  },
+  {
+   "fieldname": "tc_gv_phuong_phap",
+   "fieldtype": "Rating",
+   "label": "GV ph\u01b0\u01a1ng ph\u00e1p"
+  },
+  {
+   "fieldname": "tc_thuc_hanh",
+   "fieldtype": "Rating",
+   "label": "Th\u1ef1c h\u00e0nh"
+  },
+  {
+   "fieldname": "col1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tc_to_chuc",
+   "fieldtype": "Rating",
+   "label": "T\u1ed5 ch\u1ee9c"
+  },
+  {
+   "fieldname": "tc_co_so",
+   "fieldtype": "Rating",
+   "label": "C\u01a1 s\u1edf v\u1eadt ch\u1ea5t/n\u1ec1n t\u1ea3ng"
+  },
+  {
+   "fieldname": "tc_thu_tuc",
+   "fieldtype": "Rating",
+   "label": "Th\u1ee7 t\u1ee5c ph\u00ed \u2013 h\u00f3a \u0111\u01a1n"
+  },
+  {
+   "fieldname": "tc_ky_vong",
+   "fieldtype": "Rating",
+   "label": "\u0110\u00e1p \u1ee9ng k\u1ef3 v\u1ecdng"
+  },
+  {
+   "fieldname": "sec2",
+   "fieldtype": "Section Break",
+   "label": "\u00dd ki\u1ebfn m\u1edf"
+  },
+  {
+   "fieldname": "y_kien",
+   "fieldtype": "Small Text",
+   "label": "\u00dd ki\u1ebfn"
+  },
+  {
+   "default": "0",
+   "fieldname": "dong_y_lien_he",
+   "fieldtype": "Check",
+   "label": "\u0110\u1ed3ng \u00fd li\u00ean h\u1ec7 sau kh\u00f3a"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-06-12 00:57:23.992586",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Khao Sat Phan Hoi",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB TTDT Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB QLKH Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
