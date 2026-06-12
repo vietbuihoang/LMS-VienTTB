@@ -23,6 +23,9 @@ class VTTBKhoaDaoTao(Document):
 			thieu.append("dự toán chi tiết")
 		if thieu:
 			frappe.throw(_("Chưa hoàn thiện hồ sơ khóa (BM03): thiếu {0}.").format(", ".join(thieu)))
+		# Khóa đặt hàng (A6) bắt buộc có hợp đồng trước khai giảng (FR-18/QT31)
+		if (self.loai_hinh or "").startswith("A6") and not self.hop_dong:
+			frappe.throw(_("Khóa đào tạo theo đặt hàng (A6) phải có hợp đồng trước khi khai giảng."))
 
 	def validate_chuong_trinh_ban_hanh(self):
 		"""Chặn cứng: chỉ mở khóa khi chương trình đã ban hành (Điều 13 TT 22/2013).

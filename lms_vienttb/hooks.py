@@ -262,6 +262,7 @@ _WF_STATES = [
 	"Chờ phát", "In - soát kép", "Đã ký đóng dấu", "Đã phát",
 	"Tiếp nhận", "TTĐT xác nhận tiến độ", "TCKT lập phương án", "KTT kiểm soát", "VT duyệt", "Đã chi hoàn",
 	"Xác minh danh tính", "Đang xử lý", "Hoàn tất",
+	"Đàm phán", "Rà soát pháp lý", "Trình ký", "Đã ký",
 ]
 _WF_ACTIONS = [
 	"Trình thẩm định", "Đạt điều kiện", "Đạt giá", "Phê duyệt", "Từ chối", "Sửa lại",
@@ -271,12 +272,13 @@ _WF_ACTIONS = [
 	"Trình thẩm tra", "Trả hồ sơ", "Chuyển in", "Ký đóng dấu", "Phát",
 	"Xác nhận tiến độ", "Lập phương án", "Trình KTT", "Duyệt chi hoàn",
 	"Xác minh", "Xử lý", "Hoàn tất",
+	"Rà soát pháp lý", "Trình ký", "Ký hợp đồng",
 ]
 _WF_DOCTYPES = [
 	"VTTB De Xuat Mo Khoa", "VTTB Chuong Trinh", "VTTB Ke Hoach Dao Tao Nam",
 	"VTTB Thong Bao Tuyen Sinh", "VTTB Dang Ky Hoc Vien",
 	"VTTB Xet Hoan Thanh", "VTTB So Cap", "VTTB De Nghi Hoan Phi",
-	"VTTB Yeu Cau Chu The",
+	"VTTB Yeu Cau Chu The", "VTTB Hop Dong Dao Tao",
 ]
 
 fixtures = [

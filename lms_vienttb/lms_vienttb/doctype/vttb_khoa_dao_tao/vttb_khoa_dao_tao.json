@@ -17,6 +17,7 @@
   "loai_hinh_phu",
   "hinh_thuc",
   "loai_van_ban_xn",
+  "hop_dong",
   "sec_tg",
   "tu_ngay",
   "den_ngay",
@@ -243,13 +244,20 @@
    "print_hide": 1,
    "read_only": 1,
    "search_index": 1
+  },
+  {
+   "description": "B\u1eaft bu\u1ed9c v\u1edbi kh\u00f3a lo\u1ea1i A6 tr\u01b0\u1edbc khi khai gi\u1ea3ng",
+   "fieldname": "hop_dong",
+   "fieldtype": "Link",
+   "label": "H\u1ee3p \u0111\u1ed3ng \u0111\u1eb7t h\u00e0ng (A6)",
+   "options": "VTTB Hop Dong Dao Tao"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-06-12 00:15:03.940227",
+ "modified": "2026-06-12 03:13:05.325737",
  "modified_by": "Administrator",
  "module": "LMS VienTTB",
  "name": "VTTB Khoa Dao Tao",

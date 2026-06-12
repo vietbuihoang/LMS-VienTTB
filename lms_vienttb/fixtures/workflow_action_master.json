@@ -2,6 +2,27 @@
  {
   "docstatus": 0,
   "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 03:13:05.861460",
+  "name": "Rà soát pháp lý",
+  "workflow_action_name": "Rà soát pháp lý"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 03:13:05.867734",
+  "name": "Trình ký",
+  "workflow_action_name": "Trình ký"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 03:13:05.868974",
+  "name": "Ký hợp đồng",
+  "workflow_action_name": "Ký hợp đồng"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
   "modified": "2026-06-12 00:50:24.738039",
   "name": "Xác minh",
   "workflow_action_name": "Xác minh"

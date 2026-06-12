@@ -93,6 +93,25 @@ class TestVTTBKhoaDaoTao(FrappeTestCase):
 		k.submit()
 		self.assertEqual(k.docstatus, 1)
 
+	def test_a6_submit_yeu_cau_hop_dong(self):
+		"""Khóa A6 (đặt hàng) không được khai giảng khi chưa có hợp đồng (FR-18/QT31)."""
+		ct = _make_ct("CT-A6", ban_hanh=True)
+		gv = _make_gv("GV-A6", "Đạt chuẩn")
+		k = self._khoa("K-A6-1", ct.name, gv.name)
+		k.loai_hinh = "A6 - Đào tạo đặt hàng"
+		k.insert(ignore_permissions=True)
+		with self.assertRaises(frappe.ValidationError):
+			k.submit()
+		# có hợp đồng → submit được
+		hd = frappe.get_doc({
+			"doctype": "VTTB Hop Dong Dao Tao", "so_hop_dong": "HD-A6-001",
+			"ben_dat_hang": "BV Tinh", "gia_tri": 100000000,
+		}).insert(ignore_permissions=True)
+		k.reload()
+		k.hop_dong = hd.name
+		k.submit()
+		self.assertEqual(k.docstatus, 1)
+
 	def _make_chunhiem(self, email):
 		if not frappe.db.exists("User", email):
 			frappe.get_doc({
