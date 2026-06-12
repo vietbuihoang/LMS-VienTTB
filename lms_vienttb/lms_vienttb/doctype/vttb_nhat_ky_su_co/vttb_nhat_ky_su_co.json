@@ -1,0 +1,162 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "NKSC-.#####",
+ "creation": "2026-06-12 00:24:36.026947",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "khoa_dao_tao",
+  "ngay",
+  "la_su_co",
+  "loai_su_co",
+  "col1",
+  "muc_do",
+  "bao_cao_vt",
+  "trang_thai",
+  "sec1",
+  "mo_ta",
+  "bien_phap"
+ ],
+ "fields": [
+  {
+   "fieldname": "khoa_dao_tao",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Kh\u00f3a \u0111\u00e0o t\u1ea1o",
+   "options": "VTTB Khoa Dao Tao",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ngay",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Ng\u00e0y",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "la_su_co",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "L\u00e0 s\u1ef1 c\u1ed1"
+  },
+  {
+   "depends_on": "eval:doc.la_su_co",
+   "fieldname": "loai_su_co",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Lo\u1ea1i s\u1ef1 c\u1ed1 (8 k\u1ecbch b\u1ea3n)",
+   "options": "\nThay \u0111\u1ed5i l\u1ecbch h\u1ecdc\nThay gi\u1ea3ng vi\u00ean\nH\u1ee7y l\u1edbp\nH\u1ecdc vi\u00ean vi ph\u1ea1m\nM\u1ea5t/l\u1ed9 d\u1eef li\u1ec7u (DLCN)\nSai h\u00f3a \u0111\u01a1n\nSai ch\u1ee9ng ch\u1ec9\nS\u1ef1 c\u1ed1 h\u1eadu c\u1ea7n/thi\u1ebft b\u1ecb"
+  },
+  {
+   "fieldname": "col1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.la_su_co",
+   "fieldname": "muc_do",
+   "fieldtype": "Select",
+   "label": "M\u1ee9c \u0111\u1ed9",
+   "options": "Th\u1ea5p\nTrung b\u00ecnh\nCao\nNghi\u00eam tr\u1ecdng"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.muc_do=='Nghi\u00eam tr\u1ecdng'",
+   "fieldname": "bao_cao_vt",
+   "fieldtype": "Check",
+   "label": "\u0110\u00e3 b\u00e1o VT (24 gi\u1edd)"
+  },
+  {
+   "default": "M\u1edf",
+   "depends_on": "eval:doc.la_su_co",
+   "fieldname": "trang_thai",
+   "fieldtype": "Select",
+   "label": "Tr\u1ea1ng th\u00e1i",
+   "options": "M\u1edf\n\u0110ang x\u1eed l\u00fd\n\u0110\u00e3 \u0111\u00f3ng"
+  },
+  {
+   "fieldname": "sec1",
+   "fieldtype": "Section Break",
+   "label": "N\u1ed9i dung"
+  },
+  {
+   "fieldname": "mo_ta",
+   "fieldtype": "Small Text",
+   "label": "M\u00f4 t\u1ea3/di\u1ec5n bi\u1ebfn bu\u1ed5i h\u1ecdc",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.la_su_co",
+   "fieldname": "bien_phap",
+   "fieldtype": "Small Text",
+   "label": "Bi\u1ec7n ph\u00e1p x\u1eed l\u00fd"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-06-12 00:24:36.026947",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Nhat Ky Su Co",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB Chu Nhiem Lop",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB TTDT Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB QLKH Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

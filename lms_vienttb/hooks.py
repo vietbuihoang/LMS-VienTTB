@@ -276,6 +276,7 @@ fixtures = [
 	{"dt": "Workflow State", "filters": [["name", "in", _WF_STATES]]},
 	{"dt": "Workflow Action Master", "filters": [["name", "in", _WF_ACTIONS]]},
 	{"dt": "Custom Field", "filters": [["dt", "in", _WF_DOCTYPES], ["fieldname", "=", "workflow_state"]]},
+	{"dt": "Custom Field", "filters": [["fieldname", "like", "vttb_%"]]},
 ]
 
 
