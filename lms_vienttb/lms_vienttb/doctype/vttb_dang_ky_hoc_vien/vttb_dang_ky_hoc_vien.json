@@ -33,7 +33,8 @@
   "xac_nhan_dong_y",
   "dy_cong_khai_cc",
   "dy_khao_sat",
-  "dy_thong_tin_moi"
+  "dy_thong_tin_moi",
+  "sales_invoice"
  ],
  "fields": [
   {
@@ -190,12 +191,19 @@
    "fieldname": "dy_thong_tin_moi",
    "fieldtype": "Check",
    "label": "\u0110\u1ed3ng \u00fd nh\u1eadn th\u00f4ng tin kh\u00f3a m\u1edbi"
+  },
+  {
+   "fieldname": "sales_invoice",
+   "fieldtype": "Link",
+   "label": "H\u00f3a \u0111\u01a1n (Sales Invoice)",
+   "options": "Sales Invoice",
+   "read_only": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-06-12 03:18:53.795117",
+ "modified": "2026-06-12 04:25:12.957357",
  "modified_by": "Administrator",
  "module": "LMS VienTTB",
  "name": "VTTB Dang Ky Hoc Vien",

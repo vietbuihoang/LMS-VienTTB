@@ -18,6 +18,11 @@ HOAN_PHI = {
 }
 
 
+# FR-06 tài chính. Production: đặt COMPANY = tên Company của Viện (cấu hình ERPNext).
+COMPANY = None  # None → default company của site
+ITEM_PHI_DAO_TAO = "Phí đào tạo"  # dịch vụ KCT (không chịu thuế GTGT)
+
+
 def tinh_muc_hoan(truoc_khai_giang, phan_tram_thoi_luong):
 	"""Trả về % hoàn phí theo khung (QT12)."""
 	if truoc_khai_giang:
