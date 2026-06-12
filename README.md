@@ -37,7 +37,7 @@ bench --site <site> migrate
 
 | OI | Việc | Ảnh hưởng |
 |---|---|---|
-| OI-01 | Mã cơ sở ĐTLT (QĐ 492/QĐ-BYT) | Số hiệu chứng chỉ — sửa `lms_vienttb/config_params.py: MA_DTLT_TAM` (hiện `"0000"`) |
+| ~~OI-01~~ ✅ | Mã cơ sở ĐTLT = `0123/BYT-K2ĐT` (Viện cấp 12/6/2026) | Đã cập nhật `config_params.MA_DTLT`; số hiệu chứng chỉ dạng `[STT]/[Năm]/0123/BYT-K2ĐT-CC` |
 | OI-03 | Mức thù lao/định mức chi | `config_params.HOAN_PHI` & quyết toán |
 | OI-04 | NCC + sandbox HĐĐT | FR-07 (VTTB HDDT Log) |
 | OI-05 | Phương án website | FR-19 công khai |
