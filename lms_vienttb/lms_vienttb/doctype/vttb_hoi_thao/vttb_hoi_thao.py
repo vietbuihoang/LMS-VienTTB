@@ -13,6 +13,19 @@ class VTTBHoiThao(Document):
 	def validate(self):
 		self.validate_tran_tiet()
 
+	def on_submit(self):
+		"""FR-13/QT32: bế mạc → sinh GCN (sổ cấp loại C3, nguồn Hội thảo) cho đại biểu
+		CÓ MẶT (đối chiếu điểm danh vào-ra, chặn người vắng); số tiết đã áp trần 4/8."""
+		for r in self.dai_bieu:
+			if not r.co_mat:
+				continue
+			frappe.get_doc({
+				"doctype": "VTTB So Cap", "loai": "C3", "nguon": "Hội thảo",
+				"ho_ten": r.ho_ten, "don_vi": r.don_vi, "hoi_thao": self.name,
+				"ten_khoa": self.ten_su_kien, "so_tiet": r.so_tiet, "gio_tin_chi": r.so_tiet,
+				"ngay_duyet_bm28": self.den_ngay or frappe.utils.nowdate(), "trang_thai": "Chờ phát",
+			}).insert(ignore_permissions=True)
+
 	def validate_tran_tiet(self):
 		"""Khống chế trần số tiết quy đổi: tham dự ≤ 4, chủ trì/báo cáo ≤ 8."""
 		for r in self.dai_bieu:

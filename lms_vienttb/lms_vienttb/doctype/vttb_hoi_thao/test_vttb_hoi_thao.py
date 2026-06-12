@@ -26,3 +26,22 @@ class TestVTTBHoiThao(FrappeTestCase):
 		"""Trần tiết: 'Báo cáo'/'Chủ trì' tối đa 8 tiết."""
 		with self.assertRaises(frappe.ValidationError):
 			self._ht("Báo cáo", 9).insert(ignore_permissions=True)
+
+
+class TestVTTBHoiThaoGCN(FrappeTestCase):
+	def test_submit_sinh_gcn_chi_cho_dai_bieu_co_mat(self):
+		"""FR-13: bế mạc hội thảo → sinh GCN (sổ cấp) chỉ cho đại biểu có mặt (chặn người vắng)."""
+		ht = frappe.get_doc({
+			"doctype": "VTTB Hoi Thao", "ten_su_kien": "Hoi thao GCN", "so_tiet_quy_doi": 4,
+			"dai_bieu": [
+				{"ho_ten": "DB Co Mat", "vai_tro": "Tham dự", "so_tiet": 4, "co_mat": 1},
+				{"ho_ten": "DB Vang", "vai_tro": "Tham dự", "so_tiet": 4, "co_mat": 0},
+			],
+		})
+		ht.insert(ignore_permissions=True)
+		ht.submit()
+		so_caps = frappe.get_all("VTTB So Cap", filters={"hoi_thao": ht.name}, fields=["ho_ten", "nguon"])
+		ten = [s.ho_ten for s in so_caps]
+		self.assertIn("DB Co Mat", ten)
+		self.assertNotIn("DB Vang", ten)
+		self.assertTrue(all(s.nguon == "Hội thảo" for s in so_caps))
