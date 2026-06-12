@@ -309,3 +309,12 @@ scheduler_events = {
 		"lms_vienttb.utils.dong_ho_cap_chung_chi",
 	],
 }
+
+
+# Cầu nối e-learning LMS (FR-20/QT37)
+# ----------------------------------
+doc_events = {
+	"LMS Quiz Submission": {
+		"on_update": "lms_vienttb.lms_bridge.dong_bo_quiz",
+	},
+}

@@ -35,7 +35,8 @@
   "dy_khao_sat",
   "dy_thong_tin_moi",
   "sales_invoice",
-  "student"
+  "student",
+  "diem_kiem_tra"
  ],
  "fields": [
   {
@@ -206,12 +207,18 @@
    "label": "Student (Education)",
    "options": "Student",
    "read_only": 1
+  },
+  {
+   "fieldname": "diem_kiem_tra",
+   "fieldtype": "Float",
+   "label": "\u0110i\u1ec3m ki\u1ec3m tra (online)",
+   "read_only": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-06-12 04:35:19.300193",
+ "modified": "2026-06-12 05:00:42.611015",
  "modified_by": "Administrator",
  "module": "LMS VienTTB",
  "name": "VTTB Dang Ky Hoc Vien",
