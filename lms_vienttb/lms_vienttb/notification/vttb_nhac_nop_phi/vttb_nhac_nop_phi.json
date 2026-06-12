@@ -1,0 +1,31 @@
+{
+ "attach_files": "",
+ "attach_print": 0,
+ "channel": "Email",
+ "condition": "doc.trang_thai == '\u0110\u1ee7 \u0111i\u1ec1u ki\u1ec7n'",
+ "creation": "2026-06-12 04:06:24.244659",
+ "days_in_advance": 0,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "VTTB Dang Ky Hoc Vien",
+ "enabled": 1,
+ "event": "Value Change",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "<p>K\u00ednh g\u1eedi {{ doc.ho_ten }},</p><p>\u00d4ng/B\u00e0 \u0111\u1ee7 \u0111i\u1ec1u ki\u1ec7n tham d\u1ef1 kh\u00f3a <b>{{ doc.khoa_dao_tao }}</b>. \u0110\u1ec1 ngh\u1ecb ho\u00e0n t\u1ea5t h\u1ecdc ph\u00ed theo th\u00f4ng b\u00e1o tuy\u1ec3n sinh; n\u1ed9i dung chuy\u1ec3n kho\u1ea3n: <b>{{ doc.khoa_dao_tao }}_{{ doc.ho_ten }}_{{ doc.sdt }}</b>.</p><p>M\u00e3 h\u1ecdc vi\u00ean: {{ doc.ma_hv }}. Tr\u00e2n tr\u1ecdng.</p>",
+ "message_type": "Markdown",
+ "modified": "2026-06-12 04:06:24.244659",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Nhac Nop Phi",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "receiver_by_document_field": "email"
+  }
+ ],
+ "send_system_notification": 0,
+ "send_to_all_assignees": 0,
+ "subject": "Th\u00f4ng b\u00e1o n\u1ed9p h\u1ecdc ph\u00ed \u2014 kh\u00f3a {{ doc.khoa_dao_tao }}",
+ "value_changed": "trang_thai"
+}

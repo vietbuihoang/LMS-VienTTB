@@ -1,0 +1,1 @@
+<p>Kính gửi {{ doc.ho_ten }},</p><p>Ông/Bà đủ điều kiện tham dự khóa <b>{{ doc.khoa_dao_tao }}</b>. Đề nghị hoàn tất học phí theo thông báo tuyển sinh; nội dung chuyển khoản: <b>{{ doc.khoa_dao_tao }}_{{ doc.ho_ten }}_{{ doc.sdt }}</b>.</p><p>Mã học viên: {{ doc.ma_hv }}. Trân trọng.</p>
