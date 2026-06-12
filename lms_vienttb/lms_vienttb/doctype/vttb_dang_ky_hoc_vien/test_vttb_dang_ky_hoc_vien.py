@@ -38,6 +38,19 @@ class TestVTTBDangKyHocVien(FrappeTestCase):
 		with self.assertRaises(frappe.ValidationError):
 			dk.insert(ignore_permissions=True)
 
+	def test_web_form_consent_inline_tu_sinh_consent(self):
+		"""Đăng ký qua Web Form: tích ô đồng ý inline → tự sinh bản ghi VTTB Dong Y DLCN."""
+		khoa = _make_khoa("K-WF-1")
+		dk = frappe.get_doc({
+			"doctype": "VTTB Dang Ky Hoc Vien", "khoa_dao_tao": khoa.name, "ho_ten": "HV Web",
+			"email": "web@test.local", "xac_nhan_dong_y": 1, "dy_cong_khai_cc": 1,
+		})
+		dk.insert(ignore_permissions=True)
+		self.assertTrue(dk.dong_y_dlcn, "Phải tự sinh consent từ ô đồng ý inline")
+		consent = frappe.get_doc("VTTB Dong Y DLCN", dk.dong_y_dlcn)
+		self.assertEqual(consent.md_cong_khai_cc, 1)
+		self.assertEqual(consent.kenh, "Web Form")
+
 	def test_ok_with_consent_assigns_ma_hv(self):
 		"""Có đồng ý hợp lệ → lưu được và tự cấp mã học viên."""
 		khoa = _make_khoa("K-DK-2")

@@ -29,7 +29,11 @@
   "col_lh",
   "thong_tin_hoa_don",
   "sec_dlcn",
-  "dong_y_dlcn"
+  "dong_y_dlcn",
+  "xac_nhan_dong_y",
+  "dy_cong_khai_cc",
+  "dy_khao_sat",
+  "dy_thong_tin_moi"
  ],
  "fields": [
   {
@@ -162,12 +166,36 @@
    "fieldtype": "Link",
    "label": "B\u1ea3n \u0111\u1ed3ng \u00fd DLCN (BM40)",
    "options": "VTTB Dong Y DLCN"
+  },
+  {
+   "default": "0",
+   "fieldname": "xac_nhan_dong_y",
+   "fieldtype": "Check",
+   "label": "T\u00f4i \u0111\u00e3 \u0111\u1ecdc Th\u00f4ng b\u00e1o x\u1eed l\u00fd DLCN (BM41) v\u00e0 \u0111\u1ed3ng \u00fd"
+  },
+  {
+   "default": "0",
+   "fieldname": "dy_cong_khai_cc",
+   "fieldtype": "Check",
+   "label": "\u0110\u1ed3ng \u00fd c\u00f4ng khai 4 tr\u01b0\u1eddng khi c\u1ea5p ch\u1ee9ng ch\u1ec9"
+  },
+  {
+   "default": "0",
+   "fieldname": "dy_khao_sat",
+   "fieldtype": "Check",
+   "label": "\u0110\u1ed3ng \u00fd nh\u1eadn kh\u1ea3o s\u00e1t sau kh\u00f3a"
+  },
+  {
+   "default": "0",
+   "fieldname": "dy_thong_tin_moi",
+   "fieldtype": "Check",
+   "label": "\u0110\u1ed3ng \u00fd nh\u1eadn th\u00f4ng tin kh\u00f3a m\u1edbi"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-06-12 00:19:13.785360",
+ "modified": "2026-06-12 03:18:53.795117",
  "modified_by": "Administrator",
  "module": "LMS VienTTB",
  "name": "VTTB Dang Ky Hoc Vien",
