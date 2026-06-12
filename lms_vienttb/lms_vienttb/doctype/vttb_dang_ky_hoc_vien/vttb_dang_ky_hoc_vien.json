@@ -34,7 +34,8 @@
   "dy_cong_khai_cc",
   "dy_khao_sat",
   "dy_thong_tin_moi",
-  "sales_invoice"
+  "sales_invoice",
+  "student"
  ],
  "fields": [
   {
@@ -198,12 +199,19 @@
    "label": "H\u00f3a \u0111\u01a1n (Sales Invoice)",
    "options": "Sales Invoice",
    "read_only": 1
+  },
+  {
+   "fieldname": "student",
+   "fieldtype": "Link",
+   "label": "Student (Education)",
+   "options": "Student",
+   "read_only": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-06-12 04:25:12.957357",
+ "modified": "2026-06-12 04:35:19.300193",
  "modified_by": "Administrator",
  "module": "LMS VienTTB",
  "name": "VTTB Dang Ky Hoc Vien",
