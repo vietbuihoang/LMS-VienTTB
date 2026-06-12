@@ -22,6 +22,10 @@ HOAN_PHI = {
 COMPANY = None  # None → default company của site
 ITEM_PHI_DAO_TAO = "Phí đào tạo"  # dịch vụ KCT (không chịu thuế GTGT)
 
+# FR-07 HĐĐT. None → provider mock (dev). Production: dotted-path adapter NCC
+# (VNPT/Viettel/MISA) khi có OI-04 — vd "lms_vienttb.hddt_vnpt.phat_hanh".
+HDDT_PROVIDER = None
+
 
 def tinh_muc_hoan(truoc_khai_giang, phan_tram_thoi_luong):
 	"""Trả về % hoàn phí theo khung (QT12)."""
