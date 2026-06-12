@@ -2,6 +2,41 @@
  {
   "docstatus": 0,
   "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 00:29:08.501598",
+  "name": "Trình thẩm tra",
+  "workflow_action_name": "Trình thẩm tra"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 00:29:08.508667",
+  "name": "Trả hồ sơ",
+  "workflow_action_name": "Trả hồ sơ"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 00:31:32.758205",
+  "name": "Chuyển in",
+  "workflow_action_name": "Chuyển in"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 00:31:32.764195",
+  "name": "Ký đóng dấu",
+  "workflow_action_name": "Ký đóng dấu"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-06-12 00:31:32.765547",
+  "name": "Phát",
+  "workflow_action_name": "Phát"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
   "modified": "2026-06-12 00:19:14.119586",
   "name": "Trình soát",
   "workflow_action_name": "Trình soát"

@@ -3,6 +3,60 @@
   "docstatus": 0,
   "doctype": "Workflow State",
   "icon": "",
+  "modified": "2026-06-12 00:29:08.474510",
+  "name": "QLKH thẩm tra",
+  "style": "",
+  "workflow_state_name": "QLKH thẩm tra"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-12 00:29:08.498304",
+  "name": "Trả hồ sơ",
+  "style": "Danger",
+  "workflow_state_name": "Trả hồ sơ"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-12 00:31:32.721124",
+  "name": "Chờ phát",
+  "style": "Warning",
+  "workflow_state_name": "Chờ phát"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-12 00:31:32.742047",
+  "name": "In - soát kép",
+  "style": "",
+  "workflow_state_name": "In - soát kép"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-12 00:31:32.743869",
+  "name": "Đã ký đóng dấu",
+  "style": "",
+  "workflow_state_name": "Đã ký đóng dấu"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-12 00:31:32.745533",
+  "name": "Đã phát",
+  "style": "Success",
+  "workflow_state_name": "Đã phát"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
   "modified": "2026-06-12 00:19:14.092345",
   "name": "QLKH soát",
   "style": "",

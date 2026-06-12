@@ -1,0 +1,104 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-06-12 00:29:07.736891",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "dang_ky",
+  "ho_ten",
+  "dk_thuoc_ds",
+  "ty_le_tham_du",
+  "dk_tham_du",
+  "diem",
+  "dk_dat_kiem_tra",
+  "dk_hoan_phi",
+  "ket_luan"
+ ],
+ "fields": [
+  {
+   "columns": 2,
+   "fieldname": "dang_ky",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "\u0110\u0103ng k\u00fd HV",
+   "options": "VTTB Dang Ky Hoc Vien"
+  },
+  {
+   "columns": 2,
+   "fieldname": "ho_ten",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "H\u1ecd t\u00ean",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "dk_thuoc_ds",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "\u0110K1: Thu\u1ed9c DS l\u1edbp"
+  },
+  {
+   "columns": 1,
+   "fieldname": "ty_le_tham_du",
+   "fieldtype": "Percent",
+   "label": "T\u1ef7 l\u1ec7 tham d\u1ef1"
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "dk_tham_du",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "\u0110K2: Tham d\u1ef1 \u226580% + TH"
+  },
+  {
+   "columns": 1,
+   "fieldname": "diem",
+   "fieldtype": "Float",
+   "label": "\u0110i\u1ec3m"
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "dk_dat_kiem_tra",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "\u0110K3: \u0110\u1ea1t ki\u1ec3m tra"
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "dk_hoan_phi",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "\u0110K4: Ho\u00e0n th\u00e0nh h\u1ecdc ph\u00ed"
+  },
+  {
+   "columns": 2,
+   "fieldname": "ket_luan",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "K\u1ebft lu\u1eadn",
+   "options": "\u0110\u1ee7 \u0111i\u1ec1u ki\u1ec7n c\u1ea5p C1\n\u0110\u1ee7 \u0111i\u1ec1u ki\u1ec7n c\u1ea5p C3 (k\u00e8m gi\u1edd t\u00edn ch\u1ec9)\nCh\u1ec9 c\u1ea5p C4\nKh\u00f4ng c\u1ea5p"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-06-12 00:29:07.736891",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Xet Hoan Thanh Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

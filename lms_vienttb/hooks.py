@@ -258,16 +258,20 @@ _WF_STATES = [
 	"Lấy ý kiến", "Thẩm định Hội đồng",
 	"QLKH soát", "TCKT soát mức thu", "Đã đăng",
 	"Mới", "Hợp lệ", "Đủ điều kiện", "Không đủ điều kiện",
+	"QLKH thẩm tra", "Trả hồ sơ",
+	"Chờ phát", "In - soát kép", "Đã ký đóng dấu", "Đã phát",
 ]
 _WF_ACTIONS = [
 	"Trình thẩm định", "Đạt điều kiện", "Đạt giá", "Phê duyệt", "Từ chối", "Sửa lại",
 	"Gửi thẩm định", "Đạt có chỉnh sửa", "Đạt", "Hoàn thiện", "Ban hành", "Hết hiệu lực",
 	"Lấy ý kiến", "Họp Hội đồng", "Trình VT",
 	"Trình soát", "Đạt pháp lý", "Ký phát hành", "Xác nhận hồ sơ", "Không đạt",
+	"Trình thẩm tra", "Trả hồ sơ", "Chuyển in", "Ký đóng dấu", "Phát",
 ]
 _WF_DOCTYPES = [
 	"VTTB De Xuat Mo Khoa", "VTTB Chuong Trinh", "VTTB Ke Hoach Dao Tao Nam",
 	"VTTB Thong Bao Tuyen Sinh", "VTTB Dang Ky Hoc Vien",
+	"VTTB Xet Hoan Thanh", "VTTB So Cap",
 ]
 
 fixtures = [

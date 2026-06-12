@@ -1,0 +1,115 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "TH-.#####",
+ "creation": "2026-06-12 00:31:32.576960",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "so_cap",
+  "ly_do",
+  "quyet_dinh",
+  "ngay",
+  "mo_ta",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "so_cap",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "S\u1ed1 hi\u1ec7u thu h\u1ed3i",
+   "options": "VTTB So Cap",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ly_do",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "L\u00fd do thu h\u1ed3i",
+   "options": "C\u1ea5p sai \u0111\u1ed1i t\u01b0\u1ee3ng\nGian l\u1eadn\nN\u1ed9i dung sai kh\u00f4ng \u0111i\u1ec1u ch\u1ec9nh \u0111\u01b0\u1ee3c\nV\u01b0\u1ee3t ph\u1ea1m vi",
+   "reqd": 1
+  },
+  {
+   "fieldname": "quyet_dinh",
+   "fieldtype": "Link",
+   "label": "Quy\u1ebft \u0111\u1ecbnh thu h\u1ed3i",
+   "options": "VTTB Quyet Dinh"
+  },
+  {
+   "fieldname": "ngay",
+   "fieldtype": "Date",
+   "label": "Ng\u00e0y"
+  },
+  {
+   "fieldname": "mo_ta",
+   "fieldtype": "Small Text",
+   "label": "M\u00f4 t\u1ea3"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "VTTB Thu Hoi",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-06-12 00:31:32.576960",
+ "modified_by": "Administrator",
+ "module": "LMS VienTTB",
+ "name": "VTTB Thu Hoi",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB QLKH Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "VTTB Vien Truong",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
