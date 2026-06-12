@@ -298,3 +298,12 @@ permission_query_conditions = {
 has_permission = {
 	"VTTB Khoa Dao Tao": "lms_vienttb.permissions.khoa_dao_tao_has_permission",
 }
+
+
+# Scheduler "đồng hồ" thời hạn (LMS-VienTTB, Bảng 8.2)
+# --------------------------------------------------
+scheduler_events = {
+	"daily": [
+		"lms_vienttb.utils.dong_ho_cap_chung_chi",
+	],
+}
