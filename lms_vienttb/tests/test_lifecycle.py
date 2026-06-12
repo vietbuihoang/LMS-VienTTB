@@ -124,3 +124,64 @@ class TestLifecycle(FrappeTestCase):
 		# automation vẫn chạy qua workflow submit
 		self.assertTrue(frappe.db.exists("VTTB Khoa Dao Tao", {"de_xuat": dx.name}),
 		                "Automation sinh khóa phải chạy cả khi submit qua workflow")
+
+
+class TestScenarios(FrappeTestCase):
+	"""Các kịch bản đầu-cuối bắt buộc còn lại (BA §12.2)."""
+
+	def test_a5_hoi_thao_cap_gcn(self):
+		"""Hội thảo A5: bế mạc → GCN cho đại biểu có mặt, áp trần tiết, render được."""
+		ht = frappe.get_doc({
+			"doctype": "VTTB Hoi Thao", "ten_su_kien": "Hoi thao vong doi TBYT",
+			"tu_ngay": "2026-09-20", "den_ngay": "2026-09-20", "so_tiet_quy_doi": 4,
+			"dai_bieu": [
+				{"ho_ten": "DB A", "vai_tro": "Báo cáo", "so_tiet": 8, "co_mat": 1},
+				{"ho_ten": "DB B", "vai_tro": "Tham dự", "so_tiet": 4, "co_mat": 1},
+				{"ho_ten": "DB Vang", "vai_tro": "Tham dự", "so_tiet": 4, "co_mat": 0},
+			],
+		})
+		ht.insert(ignore_permissions=True)
+		ht.submit()
+		gcn = frappe.get_all("VTTB So Cap", filters={"hoi_thao": ht.name}, fields=["name", "ho_ten", "loai"])
+		ten = sorted(g.ho_ten for g in gcn)
+		self.assertEqual(ten, ["DB A", "DB B"])  # chỉ người có mặt
+		self.assertTrue(all(g.loai == "C3" for g in gcn))
+		html = frappe.get_print("VTTB So Cap", gcn[0].name, print_format="BM29 Chung Chi")
+		self.assertIn("GIẤY CHỨNG NHẬN", html)  # C3 → GCN, không phải "CHỨNG CHỈ"
+
+	def test_a6_dat_hang_yeu_cau_hop_dong(self):
+		"""Khóa A6 đặt hàng: không khai giảng khi thiếu hợp đồng; có hợp đồng → submit OK."""
+		ct, gv = _ensure_master()
+		hd = frappe.get_doc({
+			"doctype": "VTTB Hop Dong Dao Tao", "so_hop_dong": "HD-SC-A6",
+			"ben_dat_hang": "BV Tinh X", "gia_tri": 200000000,
+		}).insert(ignore_permissions=True)
+		khoa = frappe.get_doc({
+			"doctype": "VTTB Khoa Dao Tao", "ma_khoa": "A6-SCENARIO", "ten_khoa": "Khoa dat hang",
+			"chuong_trinh": ct, "loai_hinh": "A6 - Đào tạo đặt hàng", "hinh_thuc": "Tại Viện",
+			"tu_ngay": "2026-11-01", "den_ngay": "2026-11-10", "dia_diem": "BV Tinh X",
+			"so_hv_toi_thieu": 20, "so_hv_toi_da": 40, "muc_thu": 6000000, "chu_nhiem_lop": "Administrator",
+			"trang_thai_van_hanh": "Chuẩn bị",
+			"giang_vien": [{"giang_vien": gv, "vai_tro": "GV chính"}],
+			"du_toan": [{"khoan_muc": "Thù lao GV/trợ giảng", "du_toan": 50000000}],
+		})
+		khoa.insert(ignore_permissions=True)
+		with self.assertRaises(frappe.ValidationError):
+			khoa.submit()
+		khoa.reload()
+		khoa.hop_dong = hd.name
+		khoa.submit()
+		self.assertEqual(khoa.docstatus, 1)
+
+	def test_thu_hoi_va_chan_cap_lai(self):
+		"""Thu hồi chứng chỉ → sổ 'Đã thu hồi' → chặn cấp lại (chống hợp pháp hóa)."""
+		sc = frappe.get_doc({"doctype": "VTTB So Cap", "loai": "C1", "ho_ten": "HV Scenario",
+		                     "nam": 2045, "trang_thai": "Đã phát"}).insert(ignore_permissions=True)
+		th = frappe.get_doc({"doctype": "VTTB Thu Hoi", "so_cap": sc.name, "ly_do": "Gian lận"})
+		th.insert(ignore_permissions=True)
+		th.submit()
+		self.assertEqual(frappe.db.get_value("VTTB So Cap", sc.name, "trang_thai"), "Đã thu hồi")
+		cl = frappe.get_doc({"doctype": "VTTB Cap Lai Dieu Chinh", "so_cap_goc": sc.name,
+		                     "loai": "Cấp lại", "ly_do": "x"})
+		with self.assertRaises(frappe.ValidationError):
+			cl.insert(ignore_permissions=True)
