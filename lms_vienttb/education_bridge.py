@@ -52,6 +52,32 @@ def ensure_student_group(khoa, ten_khoa, students):
 	return sg.name
 
 
+NGUONG_THAM_DU = 80  # % tối thiểu để dự kiểm tra (vắng ≤ 20%) — QT15
+
+
+@frappe.whitelist()
+def tong_hop_diem_danh(student_group):
+	"""FR-10/QT15: cộng dồn tỷ lệ tham dự từng học viên (theo số tiết); cờ vắng > 20%.
+	Trả {student: {ty_le, du_dieu_kien_du_kiem_tra}}."""
+	rows = frappe.get_all(
+		"Student Attendance",
+		filters={"student_group": student_group, "docstatus": ["<", 2]},
+		fields=["student", "status", "vttb_so_tiet"],
+	)
+	agg = {}
+	for r in rows:
+		a = agg.setdefault(r.student, {"tong": 0, "co_mat": 0})
+		tiet = r.vttb_so_tiet or 1
+		a["tong"] += tiet
+		if r.status == "Present":
+			a["co_mat"] += tiet
+	out = {}
+	for st, a in agg.items():
+		ty_le = round(a["co_mat"] / a["tong"] * 100, 1) if a["tong"] else 0
+		out[st] = {"ty_le": ty_le, "du_dieu_kien_du_kiem_tra": ty_le >= NGUONG_THAM_DU}
+	return out
+
+
 @frappe.whitelist()
 def chot_danh_sach_lop(khoa):
 	"""QT09/BM18: với học viên 'Đủ điều kiện' → tạo Student + đưa vào Student Group của khóa."""
