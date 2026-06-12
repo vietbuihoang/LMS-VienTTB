@@ -33,6 +33,54 @@ def ensure_customer(ho_ten):
 	}).insert(ignore_permissions=True).name
 
 
+def tach_cu_phap_ck(noi_dung):
+	"""Tách cú pháp chuyển khoản [Mã khóa]_[Họ tên]_[SĐT] (QT10)."""
+	parts = [p.strip() for p in (noi_dung or "").split("_") if p.strip()]
+	return {
+		"ma_khoa": parts[0] if len(parts) > 0 else None,
+		"ho_ten": parts[1] if len(parts) > 1 else None,
+		"sdt": parts[2] if len(parts) > 2 else None,
+	}
+
+
+@frappe.whitelist()
+def khop_dang_ky(noi_dung):
+	"""Khớp tự động giao dịch ↔ đăng ký học viên theo cú pháp CK. Trả tên đăng ký hoặc None."""
+	p = tach_cu_phap_ck(noi_dung)
+	if not p["ma_khoa"]:
+		return None
+	khoa = frappe.db.get_value("VTTB Khoa Dao Tao", {"ma_khoa": p["ma_khoa"]}, "name")
+	if not khoa:
+		return None
+	filters = {"khoa_dao_tao": khoa}
+	if p["sdt"]:
+		filters["sdt"] = p["sdt"]
+	elif p["ho_ten"]:
+		filters["ho_ten"] = ["like", "%{0}%".format(p["ho_ten"])]
+	return frappe.db.get_value("VTTB Dang Ky Hoc Vien", filters, "name")
+
+
+@frappe.whitelist()
+def ghi_nhan_thu(dang_ky, so_tien=None, reference_no="CK"):
+	"""QT10: lập Payment Entry thu học phí (đối ứng Sales Invoice). Tự lập hóa đơn nếu chưa có."""
+	dk = frappe.get_doc("VTTB Dang Ky Hoc Vien", dang_ky)
+	if not dk.sales_invoice:
+		tao_hoa_don_dao_tao(dang_ky)
+		dk.reload()
+	si = frappe.get_doc("Sales Invoice", dk.sales_invoice)
+	if si.docstatus == 0:
+		si.submit()
+	from erpnext.accounts.doctype.payment_entry.payment_entry import get_payment_entry
+	pe = get_payment_entry("Sales Invoice", dk.sales_invoice)
+	if so_tien:
+		pe.paid_amount = pe.received_amount = float(so_tien)
+	pe.reference_no = reference_no
+	pe.reference_date = frappe.utils.nowdate()
+	pe.insert(ignore_permissions=True)
+	pe.submit()
+	return pe.name
+
+
 @frappe.whitelist()
 def tao_hoa_don_dao_tao(dang_ky):
 	"""Sinh Sales Invoice học phí cho 1 đăng ký (mỗi học viên 1 hóa đơn). Idempotent."""
