@@ -1,0 +1,31 @@
+{% extends "templates/web.html" %}
+{% block title %}Xác thực chứng chỉ — Viện TTB&CTYT{% endblock %}
+{% block page_content %}
+<div class="container" style="max-width: 660px; padding: 2.5rem 0;">
+  <h2 style="margin-bottom: 0.3rem;">Xác thực chứng chỉ / giấy chứng nhận</h2>
+  <p style="color:#666;">Viện Trang thiết bị và Công trình y tế — Bộ Y tế</p>
+  <form method="get" style="display:flex; gap:8px; margin:1.2rem 0;">
+    <input type="text" name="so_hieu" class="form-control"
+           placeholder="Nhập số hiệu (vd 1/2026/0123/BYT-K2ĐT-CC)"
+           value="{{ so_hieu or '' }}" style="flex:1;">
+    <button class="btn btn-primary" type="submit">Tra cứu</button>
+  </form>
+  {% if ket_qua %}
+    {% if ket_qua.found %}
+      <div style="padding:1.2rem 1.4rem; border:1px solid #d6e0f0; border-radius:10px; background:#f7faff;">
+        <div style="display:flex; justify-content:space-between;">
+          <h4 style="margin:0;">{{ ket_qua.ho_ten }}</h4>
+          <span style="font-weight:bold; color:{{ 'green' if ket_qua.hieu_luc == 'Còn hiệu lực' else '#c0392b' }};">
+            {{ ket_qua.hieu_luc }}
+          </span>
+        </div>
+        <p style="margin:.6rem 0 0;"><b>Đơn vị:</b> {{ ket_qua.don_vi or '—' }}</p>
+        <p style="margin:.2rem 0 0;"><b>Khóa đào tạo:</b> {{ ket_qua.ten_khoa or '—' }}</p>
+        <p style="margin:.2rem 0 0;"><b>Số hiệu:</b> {{ ket_qua.so_hieu }}</p>
+      </div>
+    {% else %}
+      <div class="alert alert-warning">Không tìm thấy chứng chỉ với số hiệu đã nhập.</div>
+    {% endif %}
+  {% endif %}
+</div>
+{% endblock %}
